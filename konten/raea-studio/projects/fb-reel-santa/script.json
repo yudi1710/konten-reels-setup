@@ -1,0 +1,22 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why does Santa wear red? It was not Coca-Cola.", "hold": 0.2 },
+  { "id": "s02", "type": "footage", "vo": "Many people believe a soda ad gave Santa his red suit in 1931." },
+  { "id": "s03", "type": "anim", "vo": "But rewind the clock a little further." },
+  { "id": "s04", "type": "footage", "vo": "In old England Father Christmas was pictured in green or scarlet robes lined with fur." },
+  { "id": "s05", "type": "footage", "vo": "In 1863 cartoonist Thomas Nast started drawing Santa for Harper's Weekly." },
+  { "id": "s06", "type": "footage", "vo": "Year after year his Santa grew rounder and jollier." },
+  { "id": "s07", "type": "anim", "vo": "And by 1902 Santa was already wearing red and white on the cover of Puck magazine." },
+  { "id": "s08", "type": "footage", "vo": "That is almost thirty years before the soda ads." },
+  { "id": "s09", "type": "footage", "vo": "So what did Coca-Cola do? From 1931 artist Haddon Sundblom painted Santa for its ads every Christmas for thirty three years." },
+  { "id": "s10", "type": "anim", "vo": "They did not invent the red suit. They made it famous." },
+  { "id": "s11", "type": "footage", "vo": "So the red suit is older than the soda." },
+  { "id": "s12", "type": "footage", "vo": "Red or green? Which Santa would you pick? Comment red or green and follow for part ten.", "hold": 0.6 }
+ ]
+}
