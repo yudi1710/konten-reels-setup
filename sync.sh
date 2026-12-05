@@ -22,7 +22,7 @@ done
 for f in feedback_animasi-halus-ios feedback_footage-sinkron-per-kalimat feedback_kantor-ai-lapor-sejak-awal \
   feedback_reels-70-footage-30-animasi feedback_reels-durasi-2-menit feedback_reels-english-pendek feedback_reels-full-bleed-tanpa-bingkai \
   feedback_reels-penutup-wajib feedback_reels-pola-cta-komen-kata-kunci feedback_video-gaya-baru-tiap-video feedback_tulisan-natural-bukan-ai \
-  project_facebook-reels-konten project_reels-monetisasi-ln project_seri-why-is-it-like-that reference_raea-reels reference_voicestudio; do
+  project_facebook-reels-konten project_reels-monetisasi-ln project_seri-why-is-it-like-that reference_raea-reels reference_voicestudio project_youtube-hidden-whys; do
   [ -f "$MEM_SRC/$f.md" ] && cp "$MEM_SRC/$f.md" "$REPO/memory/"
 done
 # catatan tulisan natural: buang daftar nama project kerja

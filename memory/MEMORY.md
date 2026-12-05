@@ -13,3 +13,4 @@
 - [Seri WHY IS IT LIKE THAT?](project_seri-why-is-it-like-that.md) — seri EN untuk LN, intro/badge/sting sama tiap episode
 - [Reels full-bleed tanpa bingkai](feedback_reels-full-bleed-tanpa-bingkai.md) — tiap frame gambar penuh tepi ke tepi; latar polos/margin arsip bikin FB tandai 'batas tepi'
 - [CTA komen kata kunci + follow tap](feedback_reels-pola-cta-komen-kata-kunci.md) — dari reel referensi user: tutup dengan COMMENT "KATA" + tombol Follow diklik; hook manfaat; listicle bernomor
+- [YouTube Hidden Whys](project_youtube-hidden-whys.md) — channel YT kedua @HiddenWhys, logo ? + lubang kunci emas, upload seri EN sebagai Shorts
