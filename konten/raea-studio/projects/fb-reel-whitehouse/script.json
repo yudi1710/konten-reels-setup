@@ -1,0 +1,20 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why is the White House white?" },
+  { "id": "s02", "type": "footage", "vo": "You may have heard it was painted white to hide burn marks." },
+  { "id": "s03", "type": "footage", "vo": "In 1814 British troops set it on fire during the War of 1812." },
+  { "id": "s04", "type": "anim", "vo": "But that story is a myth. The house was white before the fire." },
+  { "id": "s05", "type": "anim", "vo": "Its walls are sandstone. A soft stone full of tiny holes that soak up water." },
+  { "id": "s06", "type": "footage", "vo": "So when it was finished the walls got a coat of whitewash. Lime and rice glue and casein and lead." },
+  { "id": "s07", "type": "footage", "vo": "People were already calling it the White House by 1811. Three years before the fire." },
+  { "id": "s08", "type": "footage", "vo": "Its official name was the Executive Mansion. Until Theodore Roosevelt made White House official in 1901." },
+  { "id": "s09", "type": "footage", "vo": "So the white came first. The fire story came later." },
+  { "id": "s10", "type": "footage", "vo": "Did you believe the burn mark story? Tell me in the comments.", "hold": 1.2 }
+ ]
+}

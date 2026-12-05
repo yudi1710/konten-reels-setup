@@ -1,0 +1,61 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  {
+   "id": "s01",
+   "type": "footage",
+   "vo": "Why are school buses yellow?"
+  },
+  {
+   "id": "s02",
+   "type": "footage",
+   "vo": "Before 1939 American kids rode to school in all kinds of vehicles."
+  },
+  {
+   "id": "s03",
+   "type": "footage",
+   "vo": "Trucks and wagons and buses in every color. One district even used red white and blue."
+  },
+  {
+   "id": "s04",
+   "type": "footage",
+   "vo": "So a professor named Frank Cyr decided to fix it."
+  },
+  {
+   "id": "s05",
+   "type": "anim",
+   "vo": "In 1939 he brought transportation officials from all 48 states together for a week."
+  },
+  {
+   "id": "s06",
+   "type": "anim",
+   "vo": "Paint experts hung up color samples. They tested which one you could read best."
+  },
+  {
+   "id": "s07",
+   "type": "footage",
+   "vo": "The winner was a yellow orange with black letters. Easy to read in the dim light of early morning and late afternoon."
+  },
+  {
+   "id": "s08",
+   "type": "footage",
+   "vo": "They named it National School Bus Chrome."
+  },
+  {
+   "id": "s09",
+   "type": "footage",
+   "vo": "The same meeting set forty four standards for school buses."
+  },
+  {
+   "id": "s10",
+   "type": "footage",
+   "vo": "Today Frank Cyr is called the father of the yellow school bus. What should I explain next?",
+   "hold": 1.2
+  }
+ ]
+}

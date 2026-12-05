@@ -1,0 +1,27 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why do barber shops have red and white poles?" },
+  { "id": "s02", "type": "footage", "vo": "Because your barber used to be your surgeon." },
+  { "id": "s03", "type": "footage", "vo": "In the Middle Ages barbers did a lot more than cut hair." },
+  { "id": "s04", "type": "anim", "vo": "They pulled teeth. They set bones. And they let blood." },
+  { "id": "s05", "type": "footage", "vo": "Doctors believed that draining blood would balance the body." },
+  { "id": "s06", "type": "anim", "vo": "The patient gripped a staff so the veins would swell." },
+  { "id": "s07", "type": "anim", "vo": "A brass basin on top held the leeches. One at the bottom caught the blood." },
+  { "id": "s08", "type": "footage", "vo": "That staff and those basins became the sign outside the shop." },
+  { "id": "s09", "type": "footage", "vo": "The stripes are often read as blood and bandages." },
+  { "id": "s10", "type": "footage", "vo": "In 1540 London joined barbers and surgeons into one company." },
+  { "id": "s11", "type": "anim", "vo": "The red and white pole stood for both crafts. Red for surgery. White for barbering." },
+  { "id": "s12", "type": "footage", "vo": "In 1745 the surgeons walked out and formed their own company." },
+  { "id": "s13", "type": "footage", "vo": "The barbers kept the pole." },
+  { "id": "s14", "type": "footage", "vo": "In America blue was added. Possibly for the flag." },
+  { "id": "s15", "type": "footage", "vo": "Today it only means a haircut and a shave." },
+  { "id": "s16", "type": "footage", "vo": "So that spinning pole is a leftover from medieval surgery." },
+  { "id": "s17", "type": "footage", "vo": "Would you have let your barber pull your tooth? Tell me in the comments." }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why do pen caps have a hole on top?" },
+  { "id": "s02", "type": "footage", "vo": "It's not for the ink. It's there to keep you breathing." },
+  { "id": "s03", "type": "footage", "vo": "Kids chew on pen caps. And sometimes one gets breathed in by accident." },
+  { "id": "s04", "type": "footage", "vo": "In the UK nine children choked on pen caps between 1970 and 1984." },
+  { "id": "s05", "type": "anim", "vo": "So a safety standard now says caps must let air through. At least eight liters a minute. That's about two gallons." },
+  { "id": "s06", "type": "footage", "vo": "If a cap gets stuck in someone's airway that tiny hole can keep air flowing until help arrives." },
+  { "id": "s07", "type": "footage", "vo": "Check the pen on your desk. What should I explain next?", "hold": 1.2 }
+ ]
+}

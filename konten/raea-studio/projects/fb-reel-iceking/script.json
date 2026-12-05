@@ -1,0 +1,33 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "In 1806 people laughed at a man who tried to sell ice in the tropics." },
+  { "id": "s02", "type": "footage", "vo": "Decades later his ice was crossing the world all the way to India." },
+  { "id": "s03", "type": "footage", "vo": "His name was Frederic Tudor. He grew up in Boston where the ponds froze solid every winter." },
+  { "id": "s04", "type": "footage", "vo": "Down in the Caribbean people sweated through the heat all year. So Tudor had an idea. Why not ship the winter south?" },
+  { "id": "s05", "type": "footage", "vo": "In 1806 he sent a ship full of ice to the island of Martinique." },
+  { "id": "s06", "type": "footage", "vo": "A Boston newspaper joked that it might prove a slippery speculation." },
+  { "id": "s07", "type": "anim", "vo": "Much of the ice melted on the three week voyage. There was nowhere to store the rest. He lost four thousand five hundred dollars." },
+  { "id": "s08", "type": "footage", "vo": "More failures followed. In 1812 Tudor ended up in debtors prison." },
+  { "id": "s09", "type": "footage", "vo": "He still didn't quit. He spent years testing ways to keep ice from melting." },
+  { "id": "s10", "type": "anim", "vo": "Wood shavings. Rice chaff. Sawdust. The winner was sawdust. It was a free waste product from sawmills and it kept ice cold." },
+  { "id": "s11", "type": "anim", "vo": "He also built thick walled ice houses in hot ports so the ice could be stored and sold slowly." },
+  { "id": "s12", "type": "footage", "vo": "Then his partner Nathaniel Wyeth came up with a horse drawn ice cutter. It sliced frozen ponds into neat blocks." },
+  { "id": "s13", "type": "anim", "vo": "The cost of harvesting ice dropped from about thirty cents a ton to just ten cents." },
+  { "id": "s14", "type": "footage", "vo": "In May 1833 a ship called the Tuscany left Boston with one hundred eighty tons of ice. Its destination was Calcutta." },
+  { "id": "s15", "type": "anim", "vo": "The trip was about sixteen thousand miles. It took four months and crossed the equator twice." },
+  { "id": "s16", "type": "footage", "vo": "About one hundred tons were still frozen when it arrived. Many people in Calcutta thought it was a joke." },
+  { "id": "s17", "type": "footage", "vo": "It wasn't. Over the years Calcutta alone earned Tudor an estimated two hundred twenty thousand dollars." },
+  { "id": "s18", "type": "footage", "vo": "New England ice soon sailed to the Caribbean and South America and as far as China and Australia." },
+  { "id": "s19", "type": "anim", "vo": "At its peak the American ice trade employed an estimated ninety thousand people." },
+  { "id": "s20", "type": "footage", "vo": "Then machines learned to make ice. In the early 1900s factories and refrigerators replaced the frozen ponds." },
+  { "id": "s21", "type": "footage", "vo": "Tudor died in 1864 as a wealthy man. The guy they laughed at had turned winter into a product." },
+  { "id": "s22", "type": "footage", "vo": "Next time you drop ice into your drink remember it once took four months to cross the ocean." },
+  { "id": "s23", "type": "footage", "vo": "What everyday thing do you think started as a crazy idea? Tell me in the comments.", "hold": 1.2 }
+ ]
+}

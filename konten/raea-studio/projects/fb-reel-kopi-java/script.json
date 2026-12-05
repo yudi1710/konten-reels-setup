@@ -1,0 +1,19 @@
+{
+  "voice": "id-ID-ArdiNeural", "rate": "+15%", "pitch": "-2Hz", "gap": 0.2, "lead": 0.06, "fps": 30,
+  "segments": [
+    { "id": "s01", "vo": "Di luar negeri, kopi sering dijuluki Java. Ternyata, nama itu diambil dari Pulau Jawa." },
+    { "id": "s02", "vo": "Kopi aslinya berasal dari Etiopia, di Afrika. Sekitar abad ke-15, kopi mulai ditanam dan diseduh di Yaman." },
+    { "id": "s03", "vo": "Waktu itu, perdagangan kopi dikuasai pedagang Arab, lewat pelabuhan Mokha." },
+    { "id": "s04", "vo": "Belanda ingin punya kebun sendiri. Tahun 1696, bibit kopi dari India dikirim ke Batavia, tapi rusak kena banjir." },
+    { "id": "s05", "vo": "Tahun 1699, bibit kedua dikirim, dan kali ini tumbuh." },
+    { "id": "s06", "vo": "Tahun 1711, kopi Jawa pertama dilelang di Amsterdam." },
+    { "id": "s07", "vo": "Kopi Jawa laku keras, dan selama belasan tahun sempat menguasai sebagian besar pasar kopi di Amsterdam." },
+    { "id": "s08", "vo": "Dari situlah, orang Eropa dan Amerika menyebut secangkir kopi dengan sebutan Java." },
+    { "id": "s09", "vo": "Tapi ada sisi gelapnya. Tahun 1830, Belanda menerapkan tanam paksa. Petani dipaksa menanam tanaman ekspor, termasuk kopi." },
+    { "id": "s10", "vo": "Tahun 1860, novel Max Havelaar karya Multatuli membongkar penderitaan petani, dan bikin heboh di Belanda." },
+    { "id": "s11", "vo": "Akhir tahun 1870-an, penyakit karat daun menyerang. Kebun kopi arabika di Jawa hancur." },
+    { "id": "s12", "vo": "Sekitar tahun 1900, Belanda membawa kopi robusta yang lebih tahan penyakit. Sampai sekarang, kopi Indonesia didominasi robusta." },
+    { "id": "s13", "vo": "Jadi, kopi tubruk atau kopi sachet yang kamu minum, ceritanya sudah lebih dari tiga ratus tahun." },
+    { "id": "s14", "vo": "Kamu tim robusta, arabika, atau kopi sachet? Jawab di komentar.", "hold": 1.0 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "voice": "id-ID-ArdiNeural", "rate": "+15%", "pitch": "-2Hz", "gap": 0.2, "lead": 0.06, "fps": 30,
+  "segments": [
+    { "id": "s01", "vo": "Perekat di sepatu dan tas ini, banyak yang kira ditemukan NASA. Salah." },
+    { "id": "s02", "vo": "Ceritanya mulai tahun 1941, di pegunungan Alpen, Swiss." },
+    { "id": "s03", "vo": "George de Mestral, seorang insinyur, pulang jalan-jalan bareng anjingnya." },
+    { "id": "s04", "vo": "Baju dan bulu anjingnya penuh biji tanaman berduri, yang nempel dan susah dilepas." },
+    { "id": "s05", "vo": "Penasaran, dia lihat biji itu pakai mikroskop." },
+    { "id": "s06", "vo": "Ternyata ujung durinya bengkok seperti kait kecil. Kait itu nyangkut di serat kain yang membentuk simpul." },
+    { "id": "s07", "vo": "Dari situ idenya muncul. Satu sisi penuh kait, sisi lain penuh simpul." },
+    { "id": "s08", "vo": "Tapi bikinnya susah. Bertahun-tahun dia coba, sampai ketemu bahan yang pas, nilon." },
+    { "id": "s09", "vo": "Tahun 1955, penemuannya dipatenkan. Namanya Velcro, dari bahasa Prancis, velours dan crochet. Artinya beludru dan kait." },
+    { "id": "s10", "vo": "Awalnya jualannya sepi. Lalu NASA memakainya di misi Apollo, buat menempelkan barang supaya nggak melayang." },
+    { "id": "s11", "vo": "Dari situ orang mulai kenal. Waktu patennya habis tahun 1978, pabrik di mana-mana ikut bikin." },
+    { "id": "s12", "vo": "Makanya sekarang, perekat apa pun sering kita sebut velcro." },
+    { "id": "s13", "vo": "Dari biji berduri yang nempel di anjing, jadi perekat yang ada di sepatu kita." },
+    { "id": "s14", "vo": "Kamu dulu punya sepatu perekat kayak gini? Jawab di komentar.", "hold": 1.0 }
+  ]
+}

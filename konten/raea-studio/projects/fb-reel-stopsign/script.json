@@ -1,0 +1,20 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why are stop signs octagons?" },
+  { "id": "s02", "type": "footage", "vo": "The first ones went up in Michigan in 1915. A square. White with black letters." },
+  { "id": "s03", "type": "anim", "vo": "Then in 1922 state highway officials picked one shape to mean stop. Eight sides." },
+  { "id": "s04", "type": "footage", "vo": "Why eight? Lots of drivers back then had trouble reading. So the shape had to say it." },
+  { "id": "s05", "type": "anim", "vo": "The signs didn't reflect light at night either. An octagon was easy to spot in the dark." },
+  { "id": "s06", "type": "footage", "vo": "And from behind no other sign has that shape. So you know the other road has to stop." },
+  { "id": "s07", "type": "footage", "vo": "But for thirty years stop signs were yellow. Red paint faded too fast." },
+  { "id": "s08", "type": "footage", "vo": "In 1954 they finally turned red. The same red as a traffic light." },
+  { "id": "s09", "type": "footage", "vo": "So those eight sides talk to everyone. Even drivers who can't read the word." },
+  { "id": "s10", "type": "footage", "vo": "Did you know they used to be yellow? Tell me in the comments.", "hold": 1.2 }
+ ]
+}

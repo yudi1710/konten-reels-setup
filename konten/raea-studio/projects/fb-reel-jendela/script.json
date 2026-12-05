@@ -1,0 +1,26 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Jendela pesawat sengaja dibuat bulat. Alasannya berawal dari sebuah tragedi tahun 1954." },
+  { "id": "s02", "type": "footage", "vo": "Tahun 1952 Inggris mengoperasikan de Havilland Comet. Pesawat jet penumpang pertama di dunia." },
+  { "id": "s03", "type": "footage", "vo": "Comet terbang jauh lebih tinggi dari pesawat baling-baling. Kabinnya diberi tekanan udara supaya penumpang tetap bisa bernapas normal." },
+  { "id": "s04", "type": "footage", "vo": "Jendela dan beberapa bukaan di badannya berbentuk hampir kotak." },
+  { "id": "s05", "type": "footage", "vo": "Januari 1954 sebuah Comet pecah di udara lalu jatuh ke laut dekat Pulau Elba di Italia. Tiga puluh lima orang tewas." },
+  { "id": "s06", "type": "footage", "vo": "Tiga bulan kemudian Comet lain jatuh di dekat Napoli. Seluruh Comet akhirnya dilarang terbang." },
+  { "id": "s07", "type": "footage", "vo": "Para ahli lalu memasukkan satu badan Comet ke kolam air raksasa. Kabinnya diisi air lalu ditekan dan dikendurkan berulang kali seperti saat terbang dan mendarat." },
+  { "id": "s08", "type": "anim", "vo": "Setelah setara sekitar tiga ribu kali terbang badan pesawat itu robek. Retaknya berawal dari sudut bukaan yang hampir kotak." },
+  { "id": "s09", "type": "anim", "vo": "Di sudut yang tajam tekanan menumpuk di satu titik. Logam yang terus ditekan di situ lama-lama retak. Ini disebut kelelahan logam." },
+  { "id": "s10", "type": "anim", "vo": "Di sudut yang melengkung tekanan menyebar lebih rata. Sejak itu jendela pesawat dibuat dengan sudut membulat." },
+  { "id": "s11", "type": "footage", "vo": "Ada satu detail lagi yang sering dikira cacat. Lubang kecil di kaca jendela pesawat." },
+  { "id": "s12", "type": "anim", "vo": "Jendela pesawat punya tiga lapis. Lubang itu ada di lapisan tengah supaya tekanan kabin ditahan oleh lapisan paling luar." },
+  { "id": "s13", "type": "footage", "vo": "Kalau lapisan luar rusak lapisan tengah jadi cadangan. Lubang itu juga membuat kaca tidak gampang berembun." },
+  { "id": "s14", "type": "footage", "vo": "Jadi bentuk bulat dan lubang kecil itu bukan hiasan. Keduanya soal keselamatan." },
+  { "id": "s15", "type": "footage", "vo": "Lain kali duduk di dekat jendela pesawat. Coba cari lubang kecil itu di kacanya." },
+  { "id": "s16", "type": "footage", "vo": "Menurut kamu benda sehari-hari apa lagi yang bentuknya ternyata menyimpan cerita? Tulis di komentar.", "hold": 1.2 }
+ ]
+}

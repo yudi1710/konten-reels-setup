@@ -1,0 +1,24 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why do we say hello on the phone? It was not Bell's idea.", "hold": 0.2 },
+  { "id": "s02", "type": "footage", "vo": "Before the telephone hello was mostly a shout." },
+  { "id": "s03", "type": "footage", "vo": "Something you yelled across a field to get someone's attention." },
+  { "id": "s04", "type": "footage", "vo": "Then in 1876 Alexander Graham Bell invented the telephone." },
+  { "id": "s05", "type": "anim", "vo": "Now people had a new problem. What do you say first when you pick it up?" },
+  { "id": "s06", "type": "footage", "vo": "Bell had an answer. Ahoy! The word sailors shouted from ship to ship." },
+  { "id": "s07", "type": "anim", "vo": "But Thomas Edison had another idea." },
+  { "id": "s08", "type": "footage", "vo": "On August 15th 1877 he wrote to a telegraph company in Pittsburgh." },
+  { "id": "s09", "type": "anim", "vo": "He said they would not need a bell because hello can be heard ten to twenty feet away." },
+  { "id": "s10", "type": "footage", "vo": "Short. Loud. Easy to hear. Edison's word won." },
+  { "id": "s11", "type": "footage", "vo": "By 1889 telephone operators were even called hello girls." },
+  { "id": "s12", "type": "anim", "vo": "And ahoy? It stayed at sea." },
+  { "id": "s13", "type": "footage", "vo": "So every time you answer the phone you are using Edison's word." },
+  { "id": "s14", "type": "footage", "vo": "Would you answer the phone with ahoy? Comment ahoy below and follow for part nine.", "hold": 0.6 }
+ ]
+}

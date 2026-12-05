@@ -1,0 +1,25 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why are pencils yellow?", "hold": 0.3 },
+  { "id": "s02", "type": "footage", "vo": "Back in the 1800s most pencils were painted dark. Or not painted at all." },
+  { "id": "s03", "type": "footage", "vo": "Then in 1890 a company in Austria-Hungary launched a luxury pencil." },
+  { "id": "s04", "type": "footage", "vo": "They named it Koh-i-Noor after one of the most famous diamonds in the world." },
+  { "id": "s05", "type": "anim", "vo": "It was meant to be the best pencil money could buy. Its end was even dipped in fourteen carat gold." },
+  { "id": "s06", "type": "anim", "vo": "And unlike the others it was painted bright yellow." },
+  { "id": "s07", "type": "footage", "vo": "Why yellow? It may have been inspired by the black and gold colors of Austria-Hungary." },
+  { "id": "s08", "type": "footage", "vo": "It also hinted at the East. The best graphite back then came from Siberia." },
+  { "id": "s09", "type": "footage", "vo": "And yellow simply stood out." },
+  { "id": "s10", "type": "anim", "vo": "Rival makers copied the color so buyers would link their pencils to that famous one." },
+  { "id": "s11", "type": "footage", "vo": "Some even picked eastern names like Mikado and Mongol." },
+  { "id": "s12", "type": "footage", "vo": "Today most pencils in America are still yellow." },
+  { "id": "s13", "type": "anim", "vo": "But not everywhere. In Germany and Brazil they are often green, blue or black." },
+  { "id": "s14", "type": "footage", "vo": "So the pencil on your desk is still dressed like a luxury pencil from 1890." },
+  { "id": "s15", "type": "footage", "vo": "What color were the pencils at your school? Tell me in the comments." }
+ ]
+}

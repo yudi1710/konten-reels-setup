@@ -1,0 +1,18 @@
+{
+  "voice": "id-ID-ArdiNeural", "rate": "+13%", "pitch": "-2Hz", "gap": 0.24, "lead": 0.08, "fps": 30,
+  "segments": [
+    { "id": "s01", "vo": "HP pertama kamu Nokia? Ternyata dulu, Nokia bukan perusahaan HP. Mereka bikin kertas." },
+    { "id": "s02", "vo": "Tahun 1865, Fredrik Idestam membangun pabrik bubur kayu di tepi sungai, di Finlandia." },
+    { "id": "s03", "vo": "Beberapa tahun kemudian, dia membangun pabrik kedua dekat kota bernama Nokia. Dari situlah namanya." },
+    { "id": "s04", "vo": "Lalu Nokia bergabung dengan pabrik karet dan pabrik kabel. Tahun 1967, ketiganya resmi jadi satu perusahaan." },
+    { "id": "s05", "vo": "Produknya macam-macam. Kertas, sepatu bot karet, ban, sampai kabel." },
+    { "id": "s06", "vo": "Dari bisnis kabel dan elektronik itulah, mereka masuk ke telekomunikasi, lalu ke telepon genggam." },
+    { "id": "s07", "vo": "Tahun 1998, Nokia jadi penjual HP terbesar di dunia, dan bertahan di puncak sekitar satu dekade." },
+    { "id": "s08", "vo": "Tapi waktu HP layar sentuh datang, Nokia terlambat berubah. Penjualan HP mereka terus turun." },
+    { "id": "s09", "vo": "Tahun 2014, bisnis HP Nokia dijual ke Microsoft." },
+    { "id": "s10", "vo": "Tapi Nokia nggak tutup. Mereka fokus ke bisnis jaringan, alat-alat yang bikin sinyal HP bisa tersambung." },
+    { "id": "s11", "vo": "Jadi, bisa saja sinyal di HP kamu sekarang lewat alat buatan Nokia." },
+    { "id": "s12", "vo": "Dari kertas, sepatu bot, HP, sampai sinyal. Nokia sudah berkali-kali ganti bisnis, dan masih bertahan." },
+    { "id": "s13", "vo": "Dulu HP Nokia kamu tipe apa? Tulis di komentar.", "hold": 1.0 }
+  ]
+}

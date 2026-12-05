@@ -1,0 +1,19 @@
+{
+  "voice": "id-ID-ArdiNeural", "rate": "+13%", "pitch": "-2Hz", "gap": 0.24, "lead": 0.08, "fps": 30,
+  "segments": [
+    { "id": "s01", "vo": "Coba lihat kotak susu atau teh kotak di rumah kamu. Biasanya, ada tulisan kecil ini." },
+    { "id": "s02", "vo": "Tetra Pak. Perusahaan dari Swedia yang bikin kotaknya, bukan susunya." },
+    { "id": "s03", "vo": "Tahun 2024 saja, mereka mengirim sekitar 178 miliar kemasan ke seluruh dunia." },
+    { "id": "s04", "vo": "Dulu, susu itu repot. Dijual di botol kaca, harus disimpan dingin, dan cepat basi." },
+    { "id": "s05", "vo": "Tahun 1951, Ruben Rausing mendirikan Tetra Pak di kota Lund, Swedia." },
+    { "id": "s06", "vo": "Kemasan pertamanya aneh. Bentuknya limas segitiga, dari kertas berlapis plastik. Dari bentuk inilah nama Tetra Pak muncul." },
+    { "id": "s07", "vo": "Tahun 1963, mereka bikin versi kotak, yang lebih gampang ditumpuk di rak." },
+    { "id": "s08", "vo": "Tapi rahasia terbesarnya ada di dinding kotaknya. Kertas biar kuat, plastik biar nggak bocor, dan aluminium tipis untuk menahan cahaya dan udara." },
+    { "id": "s09", "vo": "Susunya dipanaskan sebentar di suhu tinggi, lalu diisi ke kotak yang steril, tanpa kuman ikut masuk." },
+    { "id": "s10", "vo": "Hasilnya, susu bisa tahan berbulan-bulan tanpa kulkas." },
+    { "id": "s11", "vo": "Itu yang bikin susu kotak bisa dijual di warung, sampai ke daerah yang jauh dari kota." },
+    { "id": "s12", "vo": "Bisnisnya juga cerdik. Pabrik susu pakai mesin pengisi dari Tetra Pak, lalu terus membeli bahan kemasannya dari mereka." },
+    { "id": "s13", "vo": "Dari kemasan segitiga yang aneh di Swedia, jadi kotak yang sekarang gampang ditemukan di warung." },
+    { "id": "s14", "vo": "Coba cek kotak susu di rumah kamu. Ada tulisannya? Jawab di komentar.", "hold": 1.0 }
+  ]
+}

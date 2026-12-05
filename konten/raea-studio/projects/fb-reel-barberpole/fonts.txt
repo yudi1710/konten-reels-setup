@@ -1,0 +1,4 @@
+alger.ttf
+copper.ttf
+goudyb.ttf
+goudyi.ttf

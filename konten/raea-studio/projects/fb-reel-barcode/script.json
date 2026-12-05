@@ -1,0 +1,33 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Garis-garis barcode di barang belanjaan kamu awalnya digambar pakai jari di pasir pantai." },
+  { "id": "s02", "type": "footage", "vo": "Dan angka 899 di bawahnya punya arti yang jarang orang tahu." },
+  { "id": "s03", "type": "footage", "vo": "Tahun 1948 seorang bos jaringan toko makanan datang ke kampus Drexel di Philadelphia." },
+  { "id": "s04", "type": "footage", "vo": "Dia mau alat yang bisa membaca data barang secara otomatis di kasir. Antreannya terlalu lama karena harga diketik satu per satu." },
+  { "id": "s05", "type": "footage", "vo": "Mahasiswa bernama Bernard Silver mendengar permintaan itu lalu mengajak temannya Joseph Woodland." },
+  { "id": "s06", "type": "footage", "vo": "Woodland pergi ke rumah kakeknya di Florida dan duduk di pantai memikirkan soal itu." },
+  { "id": "s07", "type": "anim", "vo": "Dia teringat kode Morse yang dia pelajari waktu jadi anggota Pramuka. Isinya cuma titik dan garis." },
+  { "id": "s08", "type": "anim", "vo": "Jarinya lalu menarik titik dan garis itu ke bawah. Titik jadi garis tipis. Garis jadi garis tebal." },
+  { "id": "s09", "type": "footage", "vo": "Dari coretan di pasir itulah ide barcode lahir." },
+  { "id": "s10", "type": "footage", "vo": "Tahun 1949 mereka mendaftarkan paten dan disetujui tahun 1952. Di gambar patennya ada garis lurus." },
+  { "id": "s11", "type": "anim", "vo": "Tapi ada juga versi lingkaran seperti papan panah. Bentuk bulat bisa dibaca dari arah mana saja." },
+  { "id": "s12", "type": "footage", "vo": "Masalahnya waktu itu belum ada laser dan komputer yang cukup murah. Patennya dijual seharga lima belas ribu dolar dan barcode belum bisa dipakai di toko selama bertahun-tahun." },
+  { "id": "s13", "type": "footage", "vo": "Tahun 1972 kode lingkaran akhirnya diuji di sebuah supermarket di Cincinnati." },
+  { "id": "s14", "type": "anim", "vo": "Ternyata tinta sering meleber saat dicetak. Lingkarannya jadi kabur dan gagal dibaca. Garis lurus lebih aman karena kalau meleber garisnya cuma jadi sedikit lebih panjang." },
+  { "id": "s15", "type": "footage", "vo": "Tahun 1973 desain garis lurus dari IBM dipilih jadi standar. Woodland sendiri ikut di tim IBM." },
+  { "id": "s16", "type": "footage", "vo": "Lalu pada 26 Juni 1974 sebungkus permen karet jadi barang pertama yang di-scan di kasir sebuah supermarket di Ohio." },
+  { "id": "s17", "type": "footage", "vo": "Sekarang barcode diperkirakan di-scan lebih dari sepuluh miliar kali setiap hari." },
+  { "id": "s18", "type": "anim", "vo": "Nah angka 899 di depan barcode artinya nomor itu didaftarkan lewat GS1 Indonesia." },
+  { "id": "s19", "type": "anim", "vo": "Tapi itu bukan tanda barangnya dibuat di Indonesia. Perusahaan bisa mendaftar di sini lalu memproduksi di negara lain." },
+  { "id": "s20", "type": "footage", "vo": "Angka paling ujung juga bukan angka biasa. Angka itu dihitung dari angka lainnya supaya mesin tahu kalau ada yang salah baca." },
+  { "id": "s21", "type": "footage", "vo": "Jadi setiap bunyi bip di kasir berawal dari coretan di pasir lebih dari tujuh puluh tahun lalu." },
+  { "id": "s22", "type": "footage", "vo": "Lain kali belanja coba lihat tiga angka pertama di barcode barangnya." },
+  { "id": "s23", "type": "footage", "vo": "Menurut kamu barang apa lagi yang asal-usulnya ternyata dari ide sederhana? Tulis di komentar.", "hold": 1.2 }
+ ]
+}

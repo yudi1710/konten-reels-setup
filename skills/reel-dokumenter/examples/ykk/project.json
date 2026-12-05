@@ -1,0 +1,107 @@
+{
+  "title": "Tiga Huruf di Ritsleting Kamu (YKK)",
+  "out": "../fb-reel-ykk-ritsleting-v2.mp4",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "music": "dark-drone",
+  "motionBlur": 3,
+  "segments": [
+    {
+      "id": "s01", "type": "footage",
+      "vo": "Coba lihat ritsleting jaket kamu. Ada tulisan ini?",
+      "caption": "ADA TULISAN INI\nDI JAKET KAMU?",
+      "shots": [{ "src": "mk_1385.mp4", "ss": 0.5, "cx": 0.92, "z0": 1.0, "z1": 1.1 }],
+      "badges": [{ "text": "YKK", "style": "plate", "word": "tulisan" }]
+    },
+    {
+      "id": "s02", "type": "footage",
+      "vo": "Tiga huruf itu milik satu perusahaan keluarga dari Jepang. Dan hampir nggak ada yang kenal mereka.",
+      "caption": "YKK.\nSIAPA MEREKA?",
+      "shots": [
+        { "src": "mk_45509.mp4", "ss": 1.0, "cx": 0.48, "z0": 1.05, "z1": 1.12, "f": 0.27 },
+        { "src": "mk_51099.mp4", "ss": 2.0, "cx": 0.3, "f": 0.25 },
+        { "src": "mk_34490.mp4", "ss": 1.0, "cx": 0.5, "z0": 1.1, "z1": 1.0, "f": 0.2 },
+        { "src": "mk_27752.mp4", "ss": 1.0, "cx": 0.48, "f": 0.28 }
+      ]
+    },
+    {
+      "id": "s03", "type": "mg", "scene": "stat",
+      "vo": "Diperkirakan, mereka menguasai hampir setengah pasar ritsleting dunia.",
+      "caption": "± SETENGAH PASAR\nRITSLETING DUNIA",
+      "params": { "kicker": "PASAR RITSLETING DUNIA", "value": 47, "center": "YKK", "display": "HAMPIR\nSETENGAH", "footnote": "*perkiraan, berdasarkan nilai pasar" }
+    },
+    {
+      "id": "s04", "type": "footage",
+      "vo": "Awalnya cuma usaha servis ritsleting rusak di Tokyo, tahun 1934.",
+      "caption": "1934\nTUKANG SERVIS RITSLETING",
+      "shots": [
+        { "src": "mk_48150.mp4", "ss": 0.5, "cx": 0.7, "grade": "sepia", "f": 0.55 },
+        { "src": "mk_12522.mp4", "ss": 1.0, "cx": 0.4, "z0": 1.1, "z1": 1.0, "grade": "sepia", "f": 0.45 }
+      ],
+      "tags": [{ "text": "ILUSTRASI" }]
+    },
+    {
+      "id": "s05", "type": "footage",
+      "vo": "Tahun 1945, pabriknya hancur kena bom. Dia pulang kampung, dan mulai lagi dari nol.",
+      "caption": "1945\nPABRIK HANCUR",
+      "shots": [
+        { "src": "arc_firebombing.jpg", "cx": 0.45, "z0": 1.0, "z1": 1.18, "grade": "archive", "f": 0.33, "flash": true },
+        { "src": "arc_ryogoku.jpg", "framed": true, "z0": 1.0, "z1": 1.12, "grade": "archive", "f": 0.3 },
+        { "src": "mk_28665.mp4", "ss": 0.5, "cx": 0.6, "z0": 1.12, "z1": 1.0, "f": 0.37 }
+      ],
+      "tags": [{ "text": "ARSIP · TOKYO 1945", "shot": 0 }, { "text": "ARSIP · TOKYO 1945", "shot": 1 }, { "text": "JEPANG", "shot": 2 }]
+    },
+    {
+      "id": "s06", "type": "mg", "scene": "breakdown",
+      "vo": "Rahasianya, mereka bikin semuanya sendiri. Logamnya, benangnya, pewarnanya, sampai mesinnya.",
+      "caption": "SEMUANYA\nBIKIN SENDIRI",
+      "params": {
+        "object": "zipper", "brand": "YKK", "title": "X-RAY",
+        "items": [
+          { "label": "LOGAM", "part": "metal", "word": "Logam" },
+          { "label": "BENANG", "part": "tape", "word": "benang" },
+          { "label": "PEWARNA", "part": "dye", "word": "pewarna" },
+          { "label": "MESIN", "part": "machine", "word": "mesin" }
+        ]
+      }
+    },
+    {
+      "id": "s07", "type": "footage",
+      "vo": "Dan mesin itu nggak pernah dijual ke siapa pun.",
+      "caption": "MESINNYA TIDAK DIJUAL.\nKE SIAPA PUN.",
+      "shots": [
+        { "src": "mk_17675.mp4", "ss": 1.0, "cx": 0.4, "f": 0.5 },
+        { "src": "mk_12342.mp4", "ss": 2.0, "cx": 0.62, "z0": 1.15, "z1": 1.0, "f": 0.5 }
+      ]
+    },
+    {
+      "id": "s08", "type": "footage",
+      "vo": "Makanya brand besar rela bayar lebih mahal. Soalnya kalau ritsletingnya rusak, satu jaket ikut jadi sampah.",
+      "caption": "RITSLETING RUSAK\n= JAKET RUSAK",
+      "shots": [
+        { "src": "mk_45509.mp4", "ss": 6.0, "cx": 0.5, "f": 0.4 },
+        { "src": "mk_46499.mp4", "ss": 2.0, "cx": 0.5, "f": 0.3 },
+        { "src": "mk_27752.mp4", "ss": 6.0, "cx": 0.46, "z0": 1.08, "z1": 1.0, "f": 0.3 }
+      ]
+    },
+    {
+      "id": "s09", "type": "mg", "scene": "title",
+      "vo": "Sekarang, tiap lihat tiga huruf itu, kamu tahu ceritanya.",
+      "caption": "SEKARANG\nKAMU TAHU CERITANYA",
+      "params": { "text": "YKK", "sub": "YOSHIDA KOGYO KABUSHIKI KAISHA" }
+    },
+    {
+      "id": "s10", "type": "footage", "hold": 1.1,
+      "vo": "Coba cek jaket kamu sekarang.",
+      "caption": "CEK JAKET KAMU\nSEKARANG",
+      "shots": [{ "src": "mk_1385.mp4", "ss": 3.0, "cx": 0.92, "z0": 1.05, "z1": 1.15 }],
+      "badges": [{ "text": "YKK", "style": "plate", "at": 0.25 }]
+    }
+  ],
+  "sfx": [
+    { "sound": "zip", "seg": "s01", "at": 0 },
+    { "sound": "boom", "seg": "s05", "at": 0 },
+    { "sound": "thud", "seg": "s07", "at": 0.05 },
+    { "sound": "zip", "seg": "s10", "at": 0.15 }
+  ]
+}

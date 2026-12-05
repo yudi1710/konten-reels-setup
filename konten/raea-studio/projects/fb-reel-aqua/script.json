@@ -1,0 +1,24 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "vo": "Tahun 1970-an ide menjual air putih dalam botol dianggap gila." },
+  { "id": "s02", "vo": "Buat apa beli air kalau di rumah bisa merebus sendiri?" },
+  { "id": "s03", "vo": "Tapi seorang pegawai Pertamina bernama Tirto Utomo melihatnya berbeda." },
+  { "id": "s04", "vo": "Awal 1970-an dia ikut perundingan dengan perusahaan Amerika. Istri salah satu tamunya diare karena air minum yang disajikan tidak bersih." },
+  { "id": "s05", "vo": "Dari situ Tirto berpikir. Orang butuh air minum yang aman dan langsung bisa diminum." },
+  { "id": "s06", "vo": "Tahun 1973 dia dan adiknya Slamet mendirikan pabrik di Bekasi. Nama perusahaannya PT Golden Mississippi." },
+  { "id": "s07", "vo": "Mereknya diusulkan seorang konsultan. Aqua artinya air dalam bahasa Latin dan bunyinya mirip nama pena Tirto waktu jadi wartawan yaitu A Kwa." },
+  { "id": "s08", "vo": "Tahun 1974 produk pertamanya keluar. Botol kaca 950 mililiter seharga 75 rupiah." },
+  { "id": "s09", "vo": "Hasilnya tidak laku. Orang mencibir dan Aqua harus bersaing dengan minuman bersoda. Menurut sejumlah sumber lima tahun pertama mereka belum balik modal dan nyaris bangkrut." },
+  { "id": "s10", "vo": "Tirto tidak berhenti. Tahun 1982 Aqua pindah dari air sumur bor ke mata air pegunungan." },
+  { "id": "s11", "vo": "Tahun 1985 muncul botol plastik 220 mililiter. Lebih ringan dan gampang dibawa ke mana-mana." },
+  { "id": "s12", "vo": "Tirto meninggal tahun 1994. Empat tahun kemudian perusahaan Prancis Danone masuk dan akhirnya menjadi pemegang saham mayoritas." },
+  { "id": "s13", "vo": "Sekarang banyak orang menyebut semua air kemasan dengan satu kata. Aqua. Apa pun mereknya." },
+  { "id": "s14", "vo": "Padahal dulu ide ini dianggap gila. Menjual air putih dalam botol.", "hold": 1 }
+ ]
+}

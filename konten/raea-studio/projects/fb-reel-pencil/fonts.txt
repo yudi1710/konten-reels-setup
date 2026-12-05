@@ -1,0 +1,4 @@
+copper.ttf
+niagsol.ttf
+perbi.ttf
+pertibd.ttf

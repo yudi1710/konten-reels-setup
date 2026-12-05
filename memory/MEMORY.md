@@ -1,0 +1,15 @@
+- [Tulisan natural, bukan gaya AI](feedback_tulisan-natural-bukan-ai.md) — berlaku di semua project dan output
+- [Proyek konten Facebook Reels](project_facebook-reels-konten.md) — niche baru fakta bisnis di balik barang sehari-hari, reel-dokumenter, tanpa kaitan ke pekerjaan
+- [Gaya baru tiap video](feedback_video-gaya-baru-tiap-video.md) — tiap Reels baru wajib editing & animasi berbeda dari sebelumnya
+- [raea untuk Reels](reference_raea-reels.md) — pipeline TTS+TSX+render raea di yaelahyuds konten/raea-studio
+- [Animasi halus ala iOS](feedback_animasi-halus-ios.md) — spring lembut, blur-in, kartu bulat; jangan kaku/norak
+- [Kantor AI lapor sejak awal](feedback_kantor-ai-lapor-sejak-awal.md) — tiap video baru: reset, project, status, deadline + ETA di langkah pertama
+- [Reels 70% footage 30% animasi](feedback_reels-70-footage-30-animasi.md) — porsi durasi wajib sejak 2026-11-25
+- [Reels durasi 2 menit](feedback_reels-durasi-2-menit.md) — semua video baru ±2 menit sejak 2026-11-25, footage layar penuh
+- [Penutup Reels wajib lengkap](feedback_reels-penutup-wajib.md) — ringkasan + sambung ke penonton + pertanyaan komentar & badge + shot = hook
+- [Video English pendek](feedback_reels-english-pendek.md) — EN untuk LN boleh 30-40 dtk pola "How/Why X?", pengecualian aturan 2 menit
+- [Monetisasi Reels LN](project_reels-monetisasi-ln.md) — RPM LN US$3,43/1.000; 70% tayangan gugur <5 detik, fokus hook 0-5 dtk
+- [Footage sinkron per kalimat](feedback_footage-sinkron-per-kalimat.md) — gambar harus cocok tiap kalimat; animasi kaku ditolak
+- [Seri WHY IS IT LIKE THAT?](project_seri-why-is-it-like-that.md) — seri EN untuk LN, intro/badge/sting sama tiap episode
+- [Reels full-bleed tanpa bingkai](feedback_reels-full-bleed-tanpa-bingkai.md) — tiap frame gambar penuh tepi ke tepi; latar polos/margin arsip bikin FB tandai 'batas tepi'
+- [CTA komen kata kunci + follow tap](feedback_reels-pola-cta-komen-kata-kunci.md) — dari reel referensi user: tutup dengan COMMENT "KATA" + tombol Follow diklik; hook manfaat; listicle bernomor

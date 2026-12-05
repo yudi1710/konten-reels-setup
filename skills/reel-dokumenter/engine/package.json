@@ -1,0 +1,11 @@
+{
+  "name": "reel-dokumenter-engine",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@napi-rs/canvas": "^0.1.0",
+    "msedge-tts": "^2.1.1"
+  }
+}

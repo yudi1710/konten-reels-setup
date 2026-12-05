@@ -1,0 +1,33 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Kotak besi ini diam-diam jadi alasan barang dari ujung dunia bisa sampai ke tangan kamu dengan murah." },
+  { "id": "s02", "type": "footage", "vo": "Dindingnya juga sengaja dibuat bergelombang. Alasannya ada di akhir video." },
+  { "id": "s03", "type": "footage", "vo": "Tahun 1937 seorang sopir truk bernama Malcom McLean mengantar muatan kapas ke pelabuhan di New Jersey." },
+  { "id": "s04", "type": "footage", "vo": "Dia harus menunggu berjam-jam. Buruh pelabuhan memindahkan muatan ke kapal satu per satu. Karung peti dan bal muatan diangkat bergantian." },
+  { "id": "s05", "type": "footage", "vo": "Sambil menunggu dia berpikir. Kenapa tidak bak truknya saja yang langsung diangkat ke kapal?" },
+  { "id": "s06", "type": "anim", "vo": "Isinya tidak perlu dibongkar. Kotaknya dipindah utuh dari truk ke kapal lalu ke truk lagi di pelabuhan tujuan." },
+  { "id": "s07", "type": "footage", "vo": "Butuh hampir dua puluh tahun sampai ide itu dijalankan. McLean membesarkan usaha truknya dulu." },
+  { "id": "s08", "type": "footage", "vo": "Tahun 1954 dia mendaftarkan paten kapal yang bisa membawa kotak-kotak itu dalam tumpukan rapi." },
+  { "id": "s09", "type": "footage", "vo": "Lalu pada 26 April 1956 sebuah kapal bekas tanker Perang Dunia Kedua bernama Ideal X berangkat dari Newark menuju Houston." },
+  { "id": "s10", "type": "anim", "vo": "Di atas geladaknya ada 58 peti kemas. Di Houston sudah menunggu 58 truk untuk mengangkutnya." },
+  { "id": "s11", "type": "anim", "vo": "Hasilnya mengejutkan. Memuat kapal dengan tangan ongkosnya sekitar 5,86 dolar per ton. Dengan peti kemas cuma 16 sen." },
+  { "id": "s12", "type": "footage", "vo": "Artinya sekitar tiga puluh enam kali lebih murah." },
+  { "id": "s13", "type": "footage", "vo": "Masalah berikutnya ukurannya beda-beda. Kotak milik satu perusahaan belum tentu cocok dengan kapal dan crane perusahaan lain." },
+  { "id": "s14", "type": "anim", "vo": "Akhir tahun 1960-an ukurannya dibakukan secara internasional. Yang paling umum panjangnya dua puluh kaki dan empat puluh kaki." },
+  { "id": "s15", "type": "anim", "vo": "Di setiap sudutnya ada lubang besi dengan bentuk yang sama di seluruh dunia. Crane mana pun bisa mengangkatnya dan mengunci tumpukannya." },
+  { "id": "s16", "type": "footage", "vo": "Sejak itu barang bisa berpindah dari pabrik ke kapal lalu ke truk atau kereta tanpa dibongkar sekali pun." },
+  { "id": "s17", "type": "footage", "vo": "Muatan yang rusak dan dicuri di pelabuhan juga berkurang karena kotaknya tertutup rapat sepanjang perjalanan." },
+  { "id": "s18", "type": "footage", "vo": "Sekarang jumlah peti kemas di dunia diperkirakan sudah puluhan juta." },
+  { "id": "s19", "type": "anim", "vo": "Lalu kenapa dindingnya bergelombang? Lembaran baja yang dilipat jadi gelombang jauh lebih kaku daripada lembaran datar." },
+  { "id": "s20", "type": "footage", "vo": "Jadi dindingnya bisa tipis dan ringan tapi tetap kuat waktu ditumpuk tinggi di atas kapal." },
+  { "id": "s21", "type": "footage", "vo": "Jadi barang murah di toko bukan cuma soal pabriknya. Ada kotak besi sederhana yang bikin ongkos kirimnya anjlok." },
+  { "id": "s22", "type": "footage", "vo": "Lain kali ada truk kontainer lewat. Coba perhatikan dinding dan sudut-sudutnya." },
+  { "id": "s23", "type": "footage", "vo": "Menurut kamu benda sederhana apa lagi yang diam-diam mengubah dunia? Tulis di komentar.", "hold": 1.2 }
+ ]
+}

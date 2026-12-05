@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why is there a tiny hole in airplane windows?" },
+  { "id": "s02", "type": "anim", "vo": "Because that window isn't one pane. It's three." },
+  { "id": "s03", "type": "anim", "vo": "The outer pane holds back the cabin pressure. The middle pane is the backup." },
+  { "id": "s04", "type": "footage", "vo": "The tiny hole is in the middle pane. It lets air through so the pressure pushes on the outer pane instead." },
+  { "id": "s05", "type": "footage", "vo": "If the outer pane ever cracks the middle one is ready to take over." },
+  { "id": "s06", "type": "footage", "vo": "Bonus. The hole lets moisture escape so your window doesn't fog up." },
+  { "id": "s07", "type": "footage", "vo": "Look for it on your next flight. What should I explain next?", "hold": 1.2 }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  {
+   "id": "s01",
+   "type": "footage",
+   "vo": "Saus yang sering dikira asli Amerika ini namanya diduga berasal dari kata yang akrab buat kita. Kecap."
+  },
+  {
+   "id": "s02",
+   "type": "footage",
+   "vo": "Dan versi pertamanya sama sekali tidak pakai tomat."
+  },
+  {
+   "id": "s03",
+   "type": "footage",
+   "vo": "Menurut teori yang paling banyak dipakai ceritanya dimulai dari pesisir selatan Cina."
+  },
+  {
+   "id": "s04",
+   "type": "footage",
+   "vo": "Orang Hokkien di sana membuat cairan asin dari ikan atau kerang yang difermentasi. Namanya kira-kira ke-ciap."
+  },
+  {
+   "id": "s05",
+   "type": "anim",
+   "vo": "Kata itu kemudian masuk ke bahasa Melayu jadi kicap atau kecap. Dari bahasa Melayu kata ini diduga masuk ke bahasa Inggris."
+  },
+  {
+   "id": "s06",
+   "type": "anim",
+   "vo": "Dalam tulisan bahasa Inggris kata ketchup pertama kali muncul tahun 1682. Ejaannya sempat berganti jadi catchup lalu catsup."
+  },
+  {
+   "id": "s07",
+   "type": "footage",
+   "vo": "Tapi orang Inggris membuat versinya sendiri. Sejak tahun 1600-an ketchup di Inggris dibuat dari jamur."
+  },
+  {
+   "id": "s08",
+   "type": "anim",
+   "vo": "Ada juga resep dari tiram dan kerang sampai kenari dan anggur. Semuanya disebut ketchup."
+  },
+  {
+   "id": "s09",
+   "type": "footage",
+   "vo": "Tomat baru muncul belakangan. Resep ketchup tomat pertama yang diketahui diterbitkan James Mease di Amerika tahun 1812."
+  },
+  {
+   "id": "s10",
+   "type": "anim",
+   "vo": "Lucunya resep ketchup tomat tahun 1817 masih memakai ikan teri. Jejak saus ikannya belum hilang."
+  },
+  {
+   "id": "s11",
+   "type": "footage",
+   "vo": "Baru di pertengahan 1800-an ikan terinya tidak dipakai lagi."
+  },
+  {
+   "id": "s12",
+   "type": "footage",
+   "vo": "Tahun 1876 perusahaan Heinz mulai menjual ketchup tomat dalam botol."
+  },
+  {
+   "id": "s13",
+   "type": "anim",
+   "vo": "Waktu itu banyak ketchup memakai pengawet bernama natrium benzoat. Keamanannya ramai diperdebatkan."
+  },
+  {
+   "id": "s14",
+   "type": "footage",
+   "vo": "Sekitar tahun 1906 Heinz membuat versi tanpa pengawet itu. Kuncinya gula dan cuka yang lebih banyak."
+  },
+  {
+   "id": "s15",
+   "type": "footage",
+   "vo": "Dari situ lahir ketchup modern yang manis dan asam seperti yang kita kenal sekarang."
+  },
+  {
+   "id": "s16",
+   "type": "footage",
+   "vo": "Sementara di Indonesia kata kecap tetap dipakai untuk saus fermentasi. Ada kecap manis kecap asin dan kecap ikan."
+  },
+  {
+   "id": "s16b",
+   "type": "footage",
+   "vo": "Kecap manis sendiri dibuat dari kedelai yang difermentasi lalu dimaniskan dengan gula aren."
+  },
+  {
+   "id": "s17",
+   "type": "footage",
+   "vo": "Jadi kecap dan ketchup itu saudara jauh. Namanya mirip tapi isinya sudah beda jauh."
+  },
+  {
+   "id": "s18",
+   "type": "footage",
+   "vo": "Saus tomat di meja makan kamu ternyata punya nenek moyang dari saus ikan."
+  },
+  {
+   "id": "s19",
+   "type": "footage",
+   "vo": "Lain kali makan pakai saus tomat dan kecap sekaligus. Ingat dua-duanya diduga berasal dari kata yang sama."
+  },
+  {
+   "id": "s20",
+   "type": "footage",
+   "vo": "Menurut kamu kata apa lagi dalam bahasa Inggris yang aslinya dari bahasa kita? Tulis di komentar.",
+   "hold": 1.2
+  }
+ ]
+}

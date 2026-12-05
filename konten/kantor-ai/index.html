@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kantor AI yaelahyuds</title>
+<style>
+  :root { --bg:#14121a; --panel:#1f1b29; --ink:#f3ead8; --dim:#a79dbb; --acc:#ffb547; --ok:#5fd38d; --work:#57b8ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: "Segoe UI", system-ui, sans-serif; display:flex; gap:18px; padding:18px; min-height:100vh; }
+  #wrap { position:relative; flex:0 0 auto; }
+  canvas { display:block; border:4px solid #2c2638; border-radius:8px; background:#000; cursor:pointer; }
+  #side { flex:1; min-width:300px; max-width:440px; display:flex; flex-direction:column; gap:14px; }
+  .card { background:var(--panel); border-radius:10px; padding:14px 16px; }
+  h1 { font-size:18px; margin:0 0 4px; }
+  h2 { font-size:13px; margin:0 0 10px; color:var(--dim); text-transform:uppercase; letter-spacing:1.5px; }
+  .sub { color:var(--dim); font-size:14px; }
+  .org { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .row { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .team { border:1px dashed #3a3349; border-radius:8px; padding:6px; display:flex; flex-direction:column; gap:6px; align-items:center; }
+  .team > b { font-size:11px; color:var(--dim); letter-spacing:1px; text-transform:uppercase; }
+  .node { background:#2a2437; border-radius:6px; padding:5px 9px; font-size:13px; display:flex; align-items:center; gap:6px; cursor:pointer; border:2px solid transparent; }
+  .node.sel { border-color:var(--acc); }
+  .dot { width:9px; height:9px; border-radius:50%; background:#666; flex:none; }
+  .dot.kerja { background:var(--work); box-shadow:0 0 8px var(--work); }
+  .dot.selesai { background:var(--ok); }
+  .node small { color:var(--dim); font-size:11px; }
+  .line { width:2px; height:10px; background:#3a3349; }
+  #detail .nm { font-size:17px; font-weight:700; }
+  #detail .say { margin-top:6px; font-size:15px; line-height:1.45; }
+  #log { font-size:13px; font-family: Consolas, monospace; color:var(--dim); max-height:200px; overflow:auto; line-height:1.55; }
+  #log b { color:var(--ink); font-weight:600; }
+  #dl .big { font-size:30px; font-weight:800; letter-spacing:-.5px; }
+  #dl .bar { height:8px; border-radius:4px; background:#2a2437; margin-top:10px; overflow:hidden; }
+  #dl .bar > div { height:100%; border-radius:4px; background:linear-gradient(90deg,#5fd38d,#57b8ff); }
+  .late { color:#ff6b6b !important; }
+  .eta { margin-left:4px; font-size:11px; color:#ffb547; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c"></canvas></div>
+<div id="side">
+  <div class="card"><h1>Kantor AI · yaelahyuds konten</h1><div class="sub" id="proj">memuat...</div></div>
+  <div class="card" id="dl"><h2>Deadline</h2><div class="sub">Belum ada deadline.</div></div>
+  <div class="card"><h2>Struktur tim</h2><div class="org" id="org"></div></div>
+  <div class="card" id="detail"><h2>Klik orangnya</h2><div class="sub">Klik salah satu AI di kantor atau di bagan untuk lihat apa yang dikerjakan.</div></div>
+  <div class="card"><h2>Log kantor</h2><div id="log"></div></div>
+</div>
+<script>
+// ---------- denah: tiap divisi punya ruangan sendiri ----------
+const W = 480, H = 300, CORY = 157; // lorong di tengah (y 142-172)
+const ROOMS = {
+  cerita:   { x:0,   y:42,  w:150, h:100, label:'TIM CERITA',   floor:['#4f6f8c','#56789a'], door:75 },
+  produksi: { x:152, y:42,  w:236, h:100, label:'TIM PRODUKSI', floor:['#6a5a8a','#725f94'], door:270 },
+  manajer:  { x:390, y:42,  w:90,  h:100, label:'MANAJER',      floor:['#8c5e43','#94654a'], door:435 },
+  mutu:     { x:0,   y:172, w:118, h:128, label:'MUTU (QC)',    floor:['#4d7d55','#55875d'], door:59 },
+  sosmed:   { x:120, y:172, w:118, h:128, label:'SOSMED',       floor:['#9a5a78','#a46282'], door:179 },
+  rapat:    { x:240, y:172, w:148, h:128, label:'RUANG RAPAT',  floor:['#7a6a52','#83725a'], door:314 },
+  pantry:   { x:390, y:172, w:90,  h:128, label:'PANTRY',       floor:['#b9a98a','#c2b294'], door:435 },
+};
+const TEAM = [
+  { id:'manajer', name:'Arga',  role:'Manajer Produksi', team:'Pimpinan',     room:'manajer',  shirt:'#3b4a8c', hair:'#2a1c14', skin:'#e0ac7e', desk:[435,92] },
+  { id:'riset',   name:'Laras', role:'Periset Fakta',    team:'Tim Cerita',   room:'cerita',   shirt:'#c0567a', hair:'#4a2a1a', skin:'#f1c49a', desk:[45,98] },
+  { id:'naskah',  name:'Bima',  role:'Penulis Naskah',   team:'Tim Cerita',   room:'cerita',   shirt:'#d98c2b', hair:'#1b1410', skin:'#c98d62', desk:[108,98] },
+  { id:'suara',   name:'Ardi',  role:'Pengisi Suara',    team:'Tim Produksi', room:'produksi', shirt:'#2e8c7a', hair:'#151010', skin:'#d9a275', desk:[190,98] },
+  { id:'footage', name:'Sekar', role:'Pencari Footage',  team:'Tim Produksi', room:'produksi', shirt:'#7a5bbf', hair:'#6b3b1f', skin:'#f0c8a0', desk:[245,98] },
+  { id:'animator',name:'Niko',  role:'Animator',         team:'Tim Produksi', room:'produksi', shirt:'#e2462b', hair:'#e8d27a', skin:'#f3cfaa', desk:[300,98] },
+  { id:'editor',  name:'Rendi', role:'Editor Video',     team:'Tim Produksi', room:'produksi', shirt:'#2b6fd9', hair:'#222',    skin:'#b97c55', desk:[355,98] },
+  { id:'qc',      name:'Tari',  role:'Pemeriksa Mutu',   team:'Mutu',         room:'mutu',     shirt:'#4f9a3a', hair:'#3a2216', skin:'#e8b88c', desk:[59,232] },
+  { id:'sosmed',  name:'Wulan', role:'Admin Sosmed',     team:'Sosmed',       room:'sosmed',   shirt:'#e07bb5', hair:'#2b1a12', skin:'#f2c79f', desk:[179,232] },
+];
+const BY = Object.fromEntries(TEAM.map(a => [a.id, a]));
+// tempat tujuan saat santai: [ruangan, x, y]
+const SPOTS = [['pantry',412,232,'Ngopi dulu ☕'], ['pantry',455,262,'Rebahan bentar di sofa'], ['rapat',268,240,null], ['rapat',360,240,null], ['rapat',314,276,null], ['cerita',75,128,null]];
+let STATUS = { agents:{} }, selected = null;
+
+// ---------- deadline ----------
+function todayAt(hhmm) { if (!hhmm) return null; const [h, m] = hhmm.split(':').map(Number); const d = new Date(); d.setHours(h, m, 0, 0); return d; }
+function sisa(d) { const ms = d - new Date(), m = Math.round(Math.abs(ms) / 60000); const txt = m >= 60 ? Math.floor(m / 60) + ' jam ' + (m % 60) + ' menit' : m + ' menit'; return ms >= 0 ? 'sisa ' + txt : 'lewat ' + txt; }
+function renderDeadline() {
+  const el = document.getElementById('dl'), d = todayAt(STATUS.deadline);
+  if (!d) { el.innerHTML = '<h2>Deadline</h2><div class="sub">Belum ada deadline.</div>'; return; }
+  const done = TEAM.filter(a => a.id !== 'manajer' && STATUS.agents[a.id]?.state === 'selesai').length;
+  const late = new Date() > d && done < 8;
+  el.innerHTML = '<h2>Deadline · ' + (STATUS.project || '') + '</h2><div class="big ' + (late ? 'late' : '') + '">' + STATUS.deadline.replace(':', '.') + '</div>' +
+    '<div class="sub ' + (late ? 'late' : '') + '">' + (done === 8 ? 'Selesai, siap upload' : sisa(d)) + ' · ' + done + '/8 tahap beres</div><div class="bar"><div style="width:' + (done / 8 * 100) + '%"></div></div>';
+}
+setInterval(renderDeadline, 1000);
+
+// ---------- bagan organisasi ----------
+function renderOrg() {
+  const node = (a) => { const s = STATUS.agents[a.id]?.state || 'idle'; const e = STATUS.eta?.[a.id] && s !== 'selesai' ? `<span class="eta">⏱ ${STATUS.eta[a.id].replace(':', '.')}</span>` : ''; return `<div class="node ${selected===a.id?'sel':''}" data-id="${a.id}"><span class="dot ${s}"></span>${a.name} <small>${a.role}</small>${e}</div>`; };
+  const teams = ['Tim Cerita','Tim Produksi','Mutu','Sosmed'];
+  document.getElementById('org').innerHTML = node(BY.manajer) + '<div class="line"></div>' +
+    '<div class="row">' + teams.map(t => `<div class="team"><b>${t}</b>${TEAM.filter(a=>a.team===t).map(node).join('')}</div>`).join('') + '</div>';
+  document.querySelectorAll('.node').forEach(n => n.onclick = () => select(n.dataset.id));
+}
+function select(id) {
+  selected = id; const a = BY[id], s = STATUS.agents[id] || {};
+  const st = { kerja:'Sedang kerja', selesai:'Tugas selesai', idle:'Santai / menunggu' }[s.state || 'idle'];
+  const et = STATUS.eta?.[id] ? ` · target ${STATUS.eta[id].replace(':', '.')} (${sisa(todayAt(STATUS.eta[id]))})` : '';
+  document.getElementById('detail').innerHTML = `<h2>${a.team} · ruang ${ROOMS[a.room].label.toLowerCase()}</h2><div class="nm">${a.name} · ${a.role}</div><div class="sub">${st}${et}</div><div class="say">“${s.say || '...'}”</div>`;
+  renderOrg(); bubble(id, s.say, 6);
+}
+const logEl = document.getElementById('log');
+function log(txt) { const t = new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}); logEl.innerHTML = `<div>[${t}] ${txt}</div>` + logEl.innerHTML; }
+
+async function poll() {
+  try {
+    const d = await (await fetch('/api/status')).json();
+    for (const a of TEAM) {
+      const prev = STATUS.agents[a.id], cur = d.agents[a.id];
+      if (cur && prev && (prev.state !== cur.state || prev.say !== cur.say)) { onStatusChange(a.id, prev, cur); log(`<b>${a.name}</b> (${a.role}): ${cur.say}`); bubble(a.id, cur.say, 6); }
+    }
+    STATUS = d;
+    document.getElementById('proj').textContent = (d.project ? `Project aktif: ${d.project}` : 'Belum ada project aktif') + ` · siap upload: ${d.ready.length} video`;
+    renderOrg(); renderDeadline();
+    if (selected) { const el = document.querySelector('#detail .say'); if (el) el.textContent = `“${d.agents[selected].say}”`; }
+  } catch (e) { document.getElementById('proj').textContent = 'Server tidak menjawab (jalankan buka-kantor-ai.bat)'; }
+}
+setInterval(poll, 3000);
+
+// ---------- kanvas tajam (ikut skala layar / devicePixelRatio) ----------
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let SCALE = 2, DPR = 1;
+function resize() {
+  DPR = window.devicePixelRatio || 1;
+  SCALE = Math.max(1.4, Math.min(3.2, (innerWidth - 520) / W, (innerHeight - 44) / H));
+  cv.style.width = W * SCALE + 'px'; cv.style.height = H * SCALE + 'px';
+  cv.width = Math.round(W * SCALE * DPR); cv.height = Math.round(H * SCALE * DPR);
+  ctx.setTransform(SCALE * DPR, 0, 0, SCALE * DPR, 0, 0); ctx.imageSmoothingEnabled = false;
+}
+addEventListener('resize', resize); resize();
+const R = (x,y,w,h,c) => { ctx.fillStyle = c; ctx.fillRect(Math.round(x),Math.round(y),w,h); };
+function text(s, x, y, size, color, align = 'left', weight = 700) {
+  ctx.font = `${weight} ${size}px "Segoe UI", sans-serif`; ctx.textAlign = align; ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = color; ctx.fillText(s, x, y); ctx.textAlign = 'left';
+}
+
+// ---------- ruangan ----------
+const WALL = '#2e2438', WALLTOP = '#e9dcc3';
+function drawRooms() {
+  // lorong
+  for (let x = 0; x < W; x += 12) R(x, 142, 12, 30, (x / 12) % 2 ? '#3c3646' : '#423b4d');
+  R(0, 156, W, 2, '#d9b45a'); // garis kuning lorong
+  // dinding atas gedung + jendela
+  R(0, 0, W, 40, WALLTOP); R(0, 36, W, 6, '#c9b38f');
+  const hr = new Date().getHours(), night = hr < 6 || hr >= 18;
+  for (const x of [20, 60, 175, 215, 255, 410]) { R(x, 8, 26, 20, '#6b5a44'); R(x + 2, 10, 22, 16, night ? '#1b2547' : '#8fd0f0'); R(x + 12, 10, 2, 16, '#6b5a44'); if (night) R(x + 5, 13, 1, 1, '#fff'); }
+  text('YAELAHYUDS', 330, 25, 10, '#7f5434', 'center', 800);
+  for (const [k, r] of Object.entries(ROOMS)) {
+    // lantai kotak-kotak
+    for (let y = r.y; y < r.y + r.h; y += 10) for (let x = r.x; x < r.x + r.w; x += 10) R(x, y, 10, 10, ((x + y) / 10) % 2 ? r.floor[0] : r.floor[1]);
+    // dinding dengan pintu menghadap lorong
+    const top = r.y < CORY;
+    R(r.x, r.y, r.w, 3, WALL); R(r.x, r.y + r.h - 3, r.w, 3, WALL); R(r.x, r.y, 3, r.h, WALL); R(r.x + r.w - 3, r.y, 3, r.h, WALL);
+    const dy = top ? r.y + r.h - 3 : r.y;
+    R(r.door - 11, dy, 22, 3, '#c9a06a'); // pintu terbuka (ambang)
+    // papan nama ruangan
+    ctx.font = '800 8px "Segoe UI", sans-serif'; const tw = ctx.measureText(r.label).width + 12;
+    const ly = top ? r.y + 6 : r.y + 8;
+    R(r.x + r.w / 2 - tw / 2, ly, tw, 13, '#1d1828'); R(r.x + r.w / 2 - tw / 2, ly + 13, tw, 1, '#000');
+    text(r.label, r.x + r.w / 2, ly + 10, 8, '#ffd27a', 'center', 800);
+  }
+  // perabot khusus
+  // pantry: mesin kopi, kulkas, sofa
+  R(400, 206, 18, 14, '#5b4636'); R(404, 198, 10, 10, '#2b2b2b'); R(406, 201, 6, 3, (t % 60 < 30) ? '#ff5b3b' : '#a33');
+  R(456, 200, 18, 26, '#dfe6ea'); R(456, 212, 18, 1, '#9aa'); R(470, 204, 2, 5, '#888');
+  R(440, 262, 34, 14, '#c0563c'); R(440, 258, 34, 6, '#a8452e');
+  // ruang rapat: meja panjang + kursi + layar
+  R(282, 228, 64, 26, '#5a3c26'); R(284, 230, 60, 22, '#7a5436');
+  [[286,224],[302,224],[318,224],[334,224],[286,256],[302,256],[318,256],[334,256]].forEach(([x,y]) => R(x, y, 8, 5, '#3d3550'));
+  R(290, 196, 48, 26, '#222'); R(292, 198, 44, 22, '#2a5a7a');
+  const ag = STATUS.agents, done = TEAM.filter(a => a.id !== 'manajer' && ag[a.id]?.state === 'selesai').length;
+  text('PROGRES', 314, 207, 6, '#fff', 'center'); R(296, 210, 36, 5, '#123'); R(296, 210, 36 * done / 8, 5, '#5fd38d'); text(done + '/8', 314, 220, 5, '#cfe', 'center');
+  if (STATUS.deadline) { R(352, 186, 32, 16, '#f7f4ee'); text('DEADLINE', 368, 193, 4, '#c0392b', 'center'); text(STATUS.deadline.replace(':', '.'), 368, 200, 6, '#1d1828', 'center'); }
+  // booth suara (peredam) di belakang meja Ardi
+  for (let i = 0; i < 6; i++) R(172 + i * 6, 64, 5, 10, i % 2 ? '#3a3050' : '#4a3d66');
+  // rak footage
+  R(226, 62, 36, 10, '#6d4a2e'); for (let i = 0; i < 6; i++) R(228 + i * 6, 63, 4, 8, ['#e2462b','#2b6fd9','#5fd38d','#ffb547'][i % 4]);
+  // papan sketsa animator
+  R(286, 60, 28, 16, '#f7f4ee'); R(290, 64, 8, 8, '#e2462b'); R(300, 66, 10, 2, '#333');
+  // rak buku tim cerita
+  R(16, 58, 40, 14, '#6d4a2e'); for (let i = 0; i < 8; i++) R(18 + i * 4.6, 60, 4, 10, ['#c0567a','#d98c2b','#2e8c7a','#7a5bbf'][i % 4]);
+  // tanaman
+  [[140,130],[376,128],[8,284],[228,284],[470,130]].forEach(([x,y]) => { R(x - 4, y, 8, 7, '#b5643a'); R(x - 6, y - 8, 12, 9, '#3f8f4a'); R(x - 3, y - 12, 6, 6, '#58b062'); });
+  // jam di ruang manajer
+  R(398, 118, 12, 12, '#333'); R(399, 119, 10, 10, '#fff'); R(403, 121, 1, 4, '#000');
+}
+
+function desk(a) {
+  const [x, y] = a.desk, s = STATUS.agents[a.id]?.state || 'idle';
+  R(x - 18, y + 4, 36, 12, '#6d4a2e'); R(x - 18, y + 4, 36, 2, '#8a6141'); R(x - 16, y + 16, 3, 5, '#4a301d'); R(x + 13, y + 16, 3, 5, '#4a301d');
+  const mx = x + 9; R(mx - 7, y - 7, 14, 11, '#222');
+  R(mx - 6, y - 6, 12, 8, s === 'kerja' ? '#123a5a' : s === 'selesai' ? '#14402a' : '#1d1d24');
+  if (s === 'kerja') for (let i = 0; i < 4; i++) R(mx - 5, y - 5 + i * 2, 2 + ((t / 6 + i * 3 + x) % 8), 1, '#57b8ff');
+  if (s === 'selesai') { R(mx - 3, y - 3, 2, 2, '#5fd38d'); R(mx - 1, y - 1, 2, 2, '#5fd38d'); R(mx + 1, y - 3, 2, 2, '#5fd38d'); R(mx + 3, y - 5, 2, 2, '#5fd38d'); }
+  R(mx - 2, y + 3, 4, 2, '#333'); R(x - 9, y + 6, 8, 2, '#d8d0c0');
+}
+
+function person(a, x, y, frame, sitting) {
+  x = Math.round(x); y = Math.round(y);
+  R(x - 5, y + 9, 10, 2, 'rgba(0,0,0,.25)');
+  const bob = sitting ? 0 : (frame % 2 ? -1 : 0);
+  if (!sitting) { R(x - 3, y + 4, 2, 5 + (frame % 2 ? 0 : -1), '#2c2c3a'); R(x + 1, y + 4, 2, 5 + (frame % 2 ? -1 : 0), '#2c2c3a'); }
+  R(x - 4, y - 4 + bob, 8, 9, a.shirt); R(x - 4, y - 4 + bob, 8, 1, 'rgba(255,255,255,.25)');
+  const typing = sitting && STATUS.agents[a.id]?.state === 'kerja', hy = typing ? Math.floor(t / 5) % 2 : 0;
+  R(x - 6, y - 2 + bob + hy, 2, 5, a.skin); R(x + 4, y - 2 + bob + (typing ? 1 - hy : 0), 2, 5, a.skin);
+  R(x - 4, y - 12 + bob, 8, 8, a.skin); R(x - 4, y - 13 + bob, 8, 3, a.hair); R(x - 5, y - 12 + bob, 1, 4, a.hair); R(x + 4, y - 12 + bob, 1, 4, a.hair);
+  const blink = (t + a.desk[0]) % 140 < 5, lk = a.look || 0; R(x - 2 + lk, y - 9 + bob, 1, blink ? 1 : 2, '#222'); R(x + 1 + lk, y - 9 + bob, 1, blink ? 1 : 2, '#222');
+}
+
+// ---------- jalan antar ruangan lewat pintu dan lorong ----------
+const doorOut = (room) => { const r = ROOMS[room]; return [r.door, r.y < CORY ? r.y + r.h - 2 : r.y + 2]; };
+function roomAt(x, y) {
+  for (const [k, r] of Object.entries(ROOMS)) if (x >= r.x && x < r.x + r.w && y >= r.y && y < r.y + r.h) return k;
+  return 'lorong';
+}
+function route(from, to, tx, ty, gx, gy) {
+  if (from === to) return [[tx, ty]];
+  const out = [];
+  if (from !== 'lorong') { const a = doorOut(from); out.push([a[0], a[1] + (ROOMS[from].y < CORY ? -6 : 6)], a, [a[0], CORY]); }
+  else out.push([gx ?? tx, CORY]);
+  if (to === 'lorong') { out.push([tx, CORY], [tx, ty]); return out; }
+  const b = doorOut(to);
+  out.push([b[0], CORY], b, [b[0], b[1] + (ROOMS[to].y < CORY ? -6 : 6)], [tx, ty]);
+  return out;
+}
+function go(g, tx, ty) { const from = roomAt(g.x, g.y), to = roomAt(tx, ty); g.path = route(from, to, tx, ty, g.x, g.y); g.room = to; }
+const AG = TEAM.map(a => ({ a, room: a.room, x: a.desk[0] - 5, y: a.desk[1] + 2, path: [], goal: 'desk', wait: 60 + Math.random() * 240, frame: 0 }));
+function think(g) {
+  if (g.path.length || g.convo) return;
+  const s = STATUS.agents[g.a.id]?.state || 'idle';
+  g.wait -= 1; if (g.wait > 0) return;
+  const home = [g.a.desk[0] - 5, g.a.desk[1] + 2];
+  const goHome = () => { go(g, home[0], home[1]); g.goal = 'desk'; };
+  if (s === 'kerja') { if (g.goal !== 'desk') goHome(); g.wait = 300; return; }
+  if (g.goal === 'desk') {
+    const sp = SPOTS[Math.floor(Math.random() * SPOTS.length)];
+    go(g, sp[1] + Math.random() * 8 - 4, sp[2] + Math.random() * 6 - 3); g.goal = 'spot';
+    g.wait = 200 + Math.random() * 250; if (sp[3] && Math.random() < .5) bubble(g.a.id, sp[3], 3);
+  } else { goHome(); g.wait = 300 + Math.random() * 500; }
+}
+function step(g) {
+  if (!g.path.length) return;
+  const [tx, ty] = g.path[0], dx = tx - g.x, dy = ty - g.y, d = Math.hypot(dx, dy);
+  if (d < 0.8) { g.x = tx; g.y = ty; g.path.shift(); return; }
+  g.x += dx / d * 0.7; g.y += dy / d * 0.7; g.frame = Math.floor(t / 8);
+}
+
+// ---------- gelembung ----------
+const BUB = {};
+function bubble(id, txt, sec) { if (txt) BUB[id] = { text: txt, until: t + sec * 60 }; }
+function drawBubble(g) {
+  const b = BUB[g.a.id]; if (!b || b.until < t) return;
+  ctx.font = '600 7px "Segoe UI", sans-serif';
+  const words = b.text.split(' '), lines = []; let cur = '';
+  for (const w of words) { if (ctx.measureText(cur + ' ' + w).width > 110 && cur) { lines.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w; }
+  lines.push(cur);
+  const wd = Math.max(...lines.map(l => ctx.measureText(l).width)) + 10, ht = lines.length * 9 + 6;
+  let bx = Math.round(g.x - wd / 2), by = Math.round(g.y - 33 - ht);
+  bx = Math.max(2, Math.min(W - wd - 2, bx)); by = Math.max(2, by);
+  R(bx, by, wd, ht, '#fffdf5'); R(bx, by + ht, wd, 1, '#888'); R(Math.round(g.x) - 1, by + ht, 3, 3, '#fffdf5');
+  lines.forEach((l, i) => text(l, bx + 5, by + 10 + i * 9, 7, '#1d1828', 'left', 600));
+}
+
+function nameTag(g) {
+  ctx.font = '800 6px "Segoe UI", sans-serif';
+  const tw = ctx.measureText(g.a.name).width + 8, x = Math.round(g.x - tw / 2), y = Math.round(g.y - 27);
+  R(x, y, tw, 9, g.convo ? '#ffb547' : 'rgba(20,16,28,.85)');
+  text(g.a.name, g.x, y + 7, 6, g.convo ? '#1d1828' : '#fff', 'center', 800);
+}
+
+// ---------- obrolan ----------
+const PIPE = ['riset', 'naskah', 'suara', 'footage', 'animator', 'editor', 'qc', 'sosmed', 'manajer'];
+const AGB = () => Object.fromEntries(AG.map(g => [g.a.id, g]));
+const CONVOS = []; let convo = null;
+const SANTAI = [
+  ['Topik berikutnya enaknya apa ya?', 'Barang di dapur aja, banyak yang orang nggak tahu asal-usulnya.'],
+  ['Video resleting kemarin tembus 6 ribu view lho.', 'Mantap. Penontonnya hampir semua orang baru.'],
+  ['Kopinya habis lagi?', 'Barusan aku isi. Ambil aja.'],
+  ['Render sekarang cepet banget ya.', 'Iya, pakai GPU. Dua menit kelar.'],
+  ['Jangan lupa teks layar harus sama dengan suara.', 'Siap, selalu aku cek kata per kata.'],
+  ['Gaya video berikutnya mau beda lagi kan?', 'Wajib. Tiap video gayanya harus baru.'],
+  ['Animasinya sekarang gaya iOS ya?', 'Iya, yang halus. Bos bilang yang kemarin masih kaku.'],
+];
+function queueConvo(aId, bId, lines, where) { if (CONVOS.length < 4) CONVOS.push({ aId, bId, lines, where }); }
+function startConvo() {
+  if (convo || !CONVOS.length) return;
+  const c = CONVOS.shift(), G = AGB(), A = G[c.aId], B = G[c.bId];
+  if (!A || !B || A.convo || B.convo) return;
+  let tx, ty;
+  if (c.where) { tx = c.where[1]; ty = c.where[2]; go(B, tx + 16, ty); B.goal = 'spot'; }
+  else {
+    // B berhenti di tempatnya; kalau sedang duduk, berdiri di samping meja
+    B.path = [];
+    if (B.goal === 'desk') { B.goal = 'spot'; B.y = B.a.desk[1] + 26; B.x = B.a.desk[0] + 2; }
+    tx = B.x - 16; ty = B.y;
+    if (roomAt(tx, ty) !== roomAt(B.x, B.y)) tx = B.x + 16; // jangan menembus dinding
+  }
+  go(A, tx, ty); A.goal = 'spot';
+  A.convo = B.convo = true; convo = { ...c, A, B, step: -1, next: 0 };
+}
+function runConvo() {
+  if (!convo) return;
+  const c = convo;
+  if (c.step < 0) { if (c.A.path.length || c.B.path.length) return; c.step = 0; c.next = t; }
+  c.A.a.look = c.B.x > c.A.x ? 1 : -1; c.B.a.look = -c.A.a.look;
+  if (t < c.next) return;
+  if (c.step < c.lines.length) {
+    const [who, txt] = c.lines[c.step];
+    const g = who === 'a' ? c.A : c.B, other = who === 'a' ? c.B : c.A;
+    bubble(g.a.id, txt, 3.2);
+    log('<b>' + g.a.name + '</b> → ' + other.a.name + ': ' + txt);
+    c.step++; c.next = t + 200; return;
+  }
+  c.A.a.look = c.B.a.look = 0;
+  c.A.convo = c.B.convo = false; c.A.wait = 20; c.B.wait = 60 + Math.random() * 100; c.A.goal = c.B.goal = 'spot'; convo = null;
+}
+function onStatusChange(id, prev, cur) {
+  if (cur.state === 'selesai' && prev.state !== 'selesai') {
+    const nx = PIPE[PIPE.indexOf(id) + 1];
+    if (nx) queueConvo(id, nx, [['a', BY[nx].name + ', bagianku beres. ' + cur.say], ['b', 'Oke, aku lanjut dari sini.']]);
+  }
+}
+setInterval(() => {
+  const ag = STATUS.agents, G = AGB();
+  const busy = TEAM.filter(a => a.id !== 'manajer' && ag[a.id]?.state === 'kerja');
+  if (busy.length && Math.random() < .6) {
+    const a = busy[Math.floor(Math.random() * busy.length)];
+    const et = STATUS.eta?.[a.id]; queueConvo('manajer', a.id, [['a', a.name + ', gimana progresnya?'], ['b', ag[a.id].say], ['a', et ? 'Sip. Target kamu jam ' + et.replace(':', '.') + ' ya.' : (STATUS.deadline ? 'Sip. Ingat deadline jam ' + STATUS.deadline.replace(':', '.') + '.' : 'Sip, lanjutkan.')]]);
+  } else {
+    const free = TEAM.filter(a => ag[a.id]?.state !== 'kerja' && !G[a.id].convo);
+    if (free.length >= 2) {
+      const i = Math.floor(Math.random() * free.length); let j = Math.floor(Math.random() * (free.length - 1)); if (j >= i) j++;
+      const L = SANTAI[Math.floor(Math.random() * SANTAI.length)];
+      queueConvo(free[i].id, free[j].id, [['a', L[0]], ['b', L[1]]], ['pantry', 412, 250]);
+    }
+  }
+}, 20000);
+
+// ---------- loop ----------
+let t = 0;
+function frame() {
+  t++;
+  startConvo(); runConvo();
+  ctx.clearRect(0, 0, W, H);
+  drawRooms();
+  const items = TEAM.map(a => ({ y: a.desk[1] + 3, draw: () => desk(a) }));
+  AG.forEach(g => { think(g); step(g); const sitting = !g.path.length && g.goal === 'desk' && !g.convo;
+    items.push({ y: g.y, draw: () => {
+      person(g.a, g.x, g.y - (sitting ? 2 : 0), g.frame, sitting);
+      if (STATUS.agents[g.a.id]?.state === 'idle' && sitting && t % 120 < 60) text('z', g.x + 7, g.y - 16 - (t % 60) / 10, 7, '#cfd8ff');
+      if (selected === g.a.id) { ctx.strokeStyle = '#ffb547'; ctx.lineWidth = 1; ctx.strokeRect(Math.round(g.x) - 7.5, Math.round(g.y) - 15.5, 15, 27); }
+    } }); });
+  items.sort((p, q) => p.y - q.y).forEach(i => i.draw());
+  AG.forEach(nameTag);
+  AG.forEach(drawBubble);
+  if (t % 420 === 0) { const ks = TEAM.filter(a => STATUS.agents[a.id]); const a = ks[Math.floor(Math.random() * ks.length)]; if (a) bubble(a.id, STATUS.agents[a.id].say, 5); }
+  requestAnimationFrame(frame);
+}
+cv.onclick = (e) => {
+  const r = cv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W, y = (e.clientY - r.top) / r.height * H;
+  let best = null, bd = 18; AG.forEach(g => { const d = Math.hypot(g.x - x, g.y - 4 - y); if (d < bd) { bd = d; best = g; } });
+  if (best) select(best.a.id);
+};
+renderOrg(); poll(); frame();
+setTimeout(() => queueConvo('manajer', 'animator', [['a', 'Niko, versi iOS-nya gimana?'], ['b', 'Udah halus, Bos. Sekarang lagi dirender Rendi.'], ['a', 'Mantap. Habis ini kita bikin video baru.']]), 2500);
+log('<b>Arga</b> (Manajer): Pagi semua, cek papan progres di ruang rapat ya.');
+</script>
+</body>
+</html>

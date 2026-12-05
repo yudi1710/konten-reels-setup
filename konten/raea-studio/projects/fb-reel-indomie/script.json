@@ -1,0 +1,67 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+17%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  {
+   "id": "s01",
+   "vo": "Mi instan pertama di Indonesia ternyata bukan Indomie."
+  },
+  {
+   "id": "s02",
+   "vo": "Tahun 1968, sebuah perusahaan patungan dengan mitra dari Jepang meluncurkan Supermi."
+  },
+  {
+   "id": "s03",
+   "vo": "Empat tahun kemudian, tahun 1972, Djajadi Djaja dan rekan-rekannya lewat Sanmaru Food mengeluarkan merek baru."
+  },
+  {
+   "id": "s04",
+   "vo": "Namanya Indomie, singkatan dari Indonesia Mie. Rasa pertamanya, kuah kaldu ayam."
+  },
+  {
+   "id": "s05",
+   "vo": "Lalu datang pemain besar. Grup Salim milik Liem Sioe Liong masuk lewat Sarimi yang dijual lebih murah."
+  },
+  {
+   "id": "s06",
+   "vo": "Daripada perang harga, tahun 1984 keduanya membentuk perusahaan patungan. Saham terbesarnya justru dipegang pihak Djajadi."
+  },
+  {
+   "id": "s07",
+   "vo": "Awal tahun 1980-an, muncul varian yang mengubah segalanya. Mi goreng tanpa kuah, terinspirasi mi goreng khas Indonesia."
+  },
+  {
+   "id": "s08",
+   "vo": "Tapi di awal tahun 1990-an, pihak Djajadi terlilit masalah keuangan. Sahamnya lepas, dan kendali pindah ke Grup Salim."
+  },
+  {
+   "id": "s09",
+   "vo": "Tahun 1994, perusahaannya dilebur menjadi Indofood. Supermi, Indomie, dan Sarimi kini ada di bawah satu atap."
+  },
+  {
+   "id": "s10",
+   "vo": "Indomie juga menyeberang jauh. Tahun 1988 mulai masuk Nigeria dan pertengahan 1990-an pabriknya berdiri di sana."
+  },
+  {
+   "id": "s11",
+   "vo": "Sekarang di Nigeria, banyak orang mengira Indomie adalah makanan asli mereka."
+  },
+  {
+   "id": "s12",
+   "vo": "Menurut Asosiasi Mi Instan Dunia, tahun 2024 orang Indonesia menghabiskan sekitar empat belas koma tujuh miliar porsi mi instan. Terbanyak kedua di dunia."
+  },
+  {
+   "id": "s13",
+   "vo": "Semuanya berawal dari sebungkus mi kuah ayam, tahun 1972."
+  },
+  {
+   "id": "s14",
+   "vo": "Kamu tim kuah atau tim goreng? Jawab di komentar.",
+   "hold": 1
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+TUTORIAL BIKIN VIDEO REELS PAKAI CLAUDE CODE DI VSCODE
+(mulai dari laptop baru yang masih kosong)
+=======================================================
+
+Intinya: semua video dikerjakan Claude Code di VSCode. Kamu siapkan alatnya
+sekali, lalu tiap video tinggal minta pakai kalimat biasa.
+
+
+BAGIAN 1 - PASANG ALAT (SEKALI SAJA, +-30 MENIT)
+-----------------------------------------------
+
+1. Pasang program
+   - VSCode           -> code.visualstudio.com
+   - Node.js (LTS)    -> nodejs.org  (centang "Add to PATH")
+   - Git for Windows  -> git-scm.com (terminal bash yang dipakai Claude)
+   Restart laptop setelah semua terpasang.
+
+2. Pasang Claude Code
+   - Buka VSCode -> ikon Extensions di kiri -> cari "Claude Code" -> Install
+   - Login pakai akun Claude kamu
+
+3. Pasang raea (mesin render video)
+   Buka PowerShell, jalankan:
+        irm https://raea.io/install.ps1 | iex
+   Lalu, masih di PowerShell:
+        raea skills install --agent claude
+   Perintah kedua memasang skill raea supaya Claude tahu cara memakainya.
+   Butuh kartu grafis dengan driver DirectX 12 atau Vulkan (laptop modern
+   umumnya sudah).
+
+4. Siapkan folder kerja
+   Buat folder, misalnya:  Documents\konten
+   Di VSCode: File -> Open Folder -> pilih folder itu.
+
+5. Cek semuanya jalan. Di terminal VSCode (Ctrl+`) ketik:
+        node -v
+        raea --version
+   Dua-duanya harus keluar angka versi.
+
+
+BAGIAN 2 - AJARI CLAUDE ATURAN KAMU (SEKALI SAJA)
+-------------------------------------------------
+
+Di laptop lama, Claude sudah "hafal" aturan kamu karena dibangun pelan-pelan
+selama banyak sesi. Di laptop baru dia mulai dari nol, jadi aturannya
+ditulis sekali di file CLAUDE.md. Claude membaca file ini setiap kali mulai.
+
+6. Buka panel Claude Code (ikon di kiri atau Ctrl+Esc), lalu tempel
+   perintah ini:
+
+   ---------------- mulai tempel ----------------
+   Buatkan file CLAUDE.md di folder ini berisi aturan konten saya, lalu
+   siapkan alat kerjanya.
+
+   Aturan konten:
+   - Saya bikin Facebook Reels niche fakta dan sejarah bisnis di balik
+     barang sehari-hari. Gaya dokumenter pendek.
+   - Balas saya pakai bahasa Indonesia yang natural, bukan gaya AI.
+   - Video Indonesia durasi +-2 menit. Video English untuk luar negeri
+     boleh 40-70 detik, judul pola "Why ...?".
+   - Porsi 70% footage asli layar penuh, 30% animasi/motion graphic.
+   - Gambar harus cocok dengan tiap kalimat narasi.
+   - Teks di layar sama dengan suara, ceritanya utuh.
+   - Tiap video gaya editing, animasi, dan musik harus beda dari video
+     sebelumnya. Animasi halus ala iOS (spring lembut, blur-in, kartu
+     bulat), jangan kaku.
+   - Hook 0-5 detik harus kuat, judul langsung kelihatan dari frame
+     pertama.
+   - Penutup wajib: ringkasan + kalimat ke penonton + pertanyaan untuk
+     komentar dengan badge COMMENT BELOW + shot terakhir sama dengan hook
+     supaya bisa loop.
+   - Jangan mengarang angka. Fakta dari sumber jelas (Wikipedia dan
+     sumbernya).
+   - Footage modern untuk cerita masa lalu diberi label ILLUSTRATION,
+     foto/film asli diberi label ARCHIVE.
+   - Hindari logo merek di footage. Atribusi CC di komentar pertama.
+   - Seri English "WHY IS IT LIKE THAT? #n": intro, badge, dan sting
+     suara sama tiap episode, simpan sebagai template setelah episode 1.
+
+   Alat kerja yang perlu disiapkan:
+   - Folder tools/ berisi script TTS memakai paket npm msedge-tts
+     (suara en-US-AndrewNeural untuk English, id-ID-ArdiNeural untuk
+     Indonesia) yang menghasilkan vo.wav dan timing tiap kata.
+   - Pakai raea untuk animasi, caption, render, dan raea check.
+   - Footage dari Mixkit (gratis), Prelinger Archives di archive.org dan
+     Wikimedia Commons (arsip domain publik).
+   - Hasil akhir encode MP4 H.264 ringan ke folder 1-siap-upload/, dan
+     caption + sumber ke caption-dan-jadwal.txt.
+   ---------------- selesai tempel ----------------
+
+   Claude akan membuat CLAUDE.md, memasang msedge-tts, dan menyiapkan
+   folder. Kalau dia minta izin menjalankan perintah, klik Allow.
+
+7. (Opsional) Kantor AI, dashboard yang menampilkan "tim" sedang kerja apa.
+   Minta ke Claude: "Buatkan dashboard Kantor AI sederhana: server Node di
+   port 4321 dan script lapor.js untuk update status tiap peran (manajer,
+   riset, naskah, suara, footage, animator, editor, qc, sosmed)."
+
+
+BAGIAN 3 - BIKIN VIDEO
+----------------------
+
+8. Kasih perintah. Contoh:
+
+   "Bikin episode 1 seri WHY IS IT LIKE THAT?, topik 'Why are school
+   buses yellow?'. Ikuti CLAUDE.md."
+
+   Untuk video bahasa Indonesia:
+
+   "Bikin Reels dokumenter 2 menit tentang kenapa kemasan Indomie warnanya
+   seperti itu. Ikuti CLAUDE.md."
+
+9. Yang dikerjakan Claude (tinggal ditunggu, kira-kira 30-60 menit):
+   1) Riset fakta
+   2) Naskah, dipecah per kalimat
+   3) Suara (TTS) + timing tiap kata
+   4) Cari, unduh, dan cek footage
+   5) Animasi dan editing ditulis sebagai kode raea (.tsx)
+   6) Musik dan efek suara
+   7) Render dengan raea, lalu raea check (teks aman, kedipan, kualitas)
+   8) Encode MP4 ke 1-siap-upload/ + caption dan sumber
+
+10. Bagian kamu
+   - Tonton videonya sekali dengan suara
+   - Kalau ada yang kurang, bilang saja, misalnya "detik 20 footagenya
+     nggak nyambung" atau "musiknya kekencengan". Claude revisi bagian
+     itu saja.
+   - Upload, lalu tempel sumber/atribusi di komentar pertama
+
+
+TIPS
+----
+- Video pertama di laptop baru biasanya butuh beberapa kali revisi karena
+  Claude belum punya contoh. Setelah 2-3 video hasilnya stabil.
+- Tiap kali kamu koreksi sesuatu, bilang "ingat ini untuk video
+  berikutnya", supaya Claude menyimpannya ke memory.
+- Kalau ada video orang lain yang gayanya kamu suka, kirim link atau
+  screenshotnya. Claude bisa meniru ritme dan gayanya.
+- Satu topik, satu perintah. Hasilnya lebih rapi daripada minta 3 video
+  sekaligus.

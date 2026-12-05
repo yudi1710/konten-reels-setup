@@ -1,0 +1,4 @@
+BERNHC.TTF
+LTYPE.TTF
+LTYPEB.TTF
+copper.ttf

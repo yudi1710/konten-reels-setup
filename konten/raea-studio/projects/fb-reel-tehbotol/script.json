@@ -1,0 +1,25 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+15%",
+ "pitch": "-2Hz",
+ "gap": 0.2,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "vo": "Teh Botol Sosro lahir gara-gara teh yang tumpah di atas truk." },
+  { "id": "s02", "vo": "Ceritanya dimulai tahun 1940 di Slawi Jawa Tengah." },
+  { "id": "s03", "vo": "Keluarga Sosrodjojo menjual teh seduh dengan merek Teh Cap Botol. Bukan minuman. Masih berupa daun teh kering." },
+  { "id": "s04", "vo": "Anak-anaknya lalu membawa teh ini ke Jakarta. Salah satunya Soegiharto Sosrodjojo." },
+  { "id": "s05", "vo": "Di Jakarta teh mereka belum dikenal. Jadi mereka keliling pasar dan menyeduh teh di tempat supaya orang bisa mencicipi." },
+  { "id": "s06", "vo": "Masalahnya menyeduh teh butuh waktu lama. Orang keburu bosan dan pergi sebelum tehnya jadi." },
+  { "id": "s07", "vo": "Mereka ganti cara. Teh diseduh di kantor lalu dibawa ke pasar dalam panci besar di atas bak truk terbuka." },
+  { "id": "s08", "vo": "Di jalan tehnya malah tumpah. Yang sampai ke pasar tinggal sedikit dan mereka rugi." },
+  { "id": "s09", "vo": "Akhirnya teh dimasukkan ke botol bekas kecap dan limun yang sudah dibersihkan. Tidak tumpah lagi." },
+  { "id": "s10", "vo": "Dari situ muncul ide menjual teh yang sudah siap minum dalam botol. Tahun 1969 namanya Tehbotol Sosro." },
+  { "id": "s11", "vo": "Gabungan dari merek lama Teh Cap Botol dan nama keluarga Sosrodjojo." },
+  { "id": "s12", "vo": "Tahun 1974 PT Sinar Sosro berdiri. Desain botol dari tahun itu masih dipakai sampai sekarang." },
+  { "id": "s12b", "vo": "Lalu muncul slogan yang sampai sekarang diingat banyak orang. Apa pun makanannya minumnya Teh Botol Sosro." },
+  { "id": "s13", "vo": "Sekarang pabriknya ada belasan dan produknya diekspor ke berbagai negara." },
+  { "id": "s14", "vo": "Semua berawal dari teh yang tumpah di atas truk.", "hold": 1 }
+ ]
+}

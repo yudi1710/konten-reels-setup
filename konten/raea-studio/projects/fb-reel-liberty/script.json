@@ -1,0 +1,61 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  {
+   "id": "s01",
+   "type": "footage",
+   "vo": "Why is the Statue of Liberty green?"
+  },
+  {
+   "id": "s02",
+   "type": "footage",
+   "vo": "It wasn't always. In 1886 it was shiny reddish brown copper."
+  },
+  {
+   "id": "s03",
+   "type": "footage",
+   "vo": "It was built in Paris first. Then taken apart and shipped across the ocean."
+  },
+  {
+   "id": "s04",
+   "type": "footage",
+   "vo": "Its copper skin is only as thick as two pennies."
+  },
+  {
+   "id": "s05",
+   "type": "footage",
+   "vo": "Air and water and pollution slowly reacted with that copper."
+  },
+  {
+   "id": "s06",
+   "type": "footage",
+   "vo": "By 1906 a green layer covered the whole statue."
+  },
+  {
+   "id": "s07",
+   "type": "footage",
+   "vo": "Congress thought it was rust. So it approved money to paint it."
+  },
+  {
+   "id": "s08",
+   "type": "footage",
+   "vo": "People protested. In the end only the inside got painted."
+  },
+  {
+   "id": "s09",
+   "type": "anim",
+   "vo": "And that green layer actually protects the copper underneath from corroding."
+  },
+  {
+   "id": "s10",
+   "type": "footage",
+   "vo": "So the green is on purpose now. Which landmark should I explain next?",
+   "hold": 1.2
+  }
+ ]
+}

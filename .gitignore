@@ -1,0 +1,10 @@
+# media besar tidak masuk repo
+*.mp4
+*.mov
+*.webm
+*.mp3
+node_modules/
+out/
+dl/
+sheet/
+.raea/
