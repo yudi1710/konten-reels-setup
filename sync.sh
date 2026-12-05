@@ -34,6 +34,7 @@ done > "$REPO/memory/MEMORY.md"
 # 3. alat kantor AI, caption, tutorial
 mkdir -p "$REPO/konten/kantor-ai"
 cp "$KONTEN/kantor-ai/"{lapor.js,server.js,index.html,buka-kantor-ai.bat} "$REPO/konten/kantor-ai/"
+[ -d "$KONTEN/youtube-hidden-whys" ] && cp -r "$KONTEN/youtube-hidden-whys" "$REPO/konten/"
 cp "$KONTEN/caption-dan-jadwal.txt" "$KONTEN/"TUTORIAL-*.txt "$REPO/konten/" 2>/dev/null || true
 
 # 4. raea-studio: kode tiap project + aset kecil (sfx, font dicatat namanya saja)
