@@ -17,6 +17,7 @@ const LIST: T[] = [
   { n: 7, bg: "e7.jpg", top: "WHY ARE PENCILS", key: "YELLOW?", keyBg: "#F2B705", keyFg: C.ink, stamp: "BLAME 1890" },
   { n: 8, bg: "e8.jpg", top: "WHY DO WE SAY", key: "HELLO?", keyBg: C.ink, keyFg: C.gold, stamp: "NOT BELL'S IDEA" },
   { n: 9, bg: "e9.jpg", top: "WHY DOES SANTA", key: "WEAR RED?", keyBg: C.red, keyFg: C.cream, stamp: "NOT COCA-COLA" },
+  { n: 10, bg: "e10.jpg", top: "WHY DO WE WRITE", key: "XMAS?", keyBg: C.ink, keyFg: C.gold, stamp: "IT'S GREEK" },
 ];
 
 function Mark({ s }: { s: number }) {

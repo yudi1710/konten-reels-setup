@@ -1,0 +1,7 @@
+CASTELAR.TTF
+CENTAUR.TTF
+ITCBLKAD.TTF
+MTCORSVA.TTF
+copper.ttf
+pala.ttf
+palab.ttf

@@ -1,0 +1,22 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why do we write Xmas? It is not taking Christ out of Christmas.", "tts": "Why do we write Exmas? It is not taking Christ out of Christmas.", "hold": 0.2 },
+  { "id": "s02", "type": "footage", "vo": "A lot of people think the X is a lazy modern shortcut that erases his name." },
+  { "id": "s03", "type": "anim", "vo": "But that X is not the English letter X." },
+  { "id": "s04", "type": "anim", "vo": "It is Chi, the first letter of Christ in Greek.", "tts": "It is Kai, the first letter of Christ in Greek." },
+  { "id": "s05", "type": "footage", "vo": "Over twelve hundred years ago monks painted the Chi Rho as a symbol of Christ.", "tts": "Over twelve hundred years ago monks painted the Kai Roe as a symbol of Christ." },
+  { "id": "s06", "type": "footage", "vo": "And around 1100 English scribes were already writing Christmas with that X." },
+  { "id": "s07", "type": "anim", "vo": "Xmas shows up in letters by the seventeen hundreds.", "tts": "Exmas shows up in letters by the seventeen hundreds." },
+  { "id": "s08", "type": "footage", "vo": "Writers like Lord Byron and Lewis Carroll used it too." },
+  { "id": "s09", "type": "footage", "vo": "For a scribe it simply saved time and ink." },
+  { "id": "s10", "type": "anim", "vo": "So the X does not remove Christ. The X is Christ." },
+  { "id": "s11", "type": "footage", "vo": "Xmas is even older than the United States.", "tts": "Exmas is even older than the United States." },
+  { "id": "s12", "type": "footage", "vo": "Xmas or Christmas? Which one do you write? Comment X or Christmas and follow for part eleven.", "tts": "Exmas or Christmas? Which one do you write? Comment X or Christmas and follow for part eleven.", "hold": 0.6 }
+ ]
+}
