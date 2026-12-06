@@ -1,0 +1,21 @@
+{
+ "voice": "clone-yudi-omnivoice",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "ref_text": "(transkrip assets/ref-yudi.wav di laptop; rekaman tidak ikut repo)",
+ "segments": [
+  { "id": "s01", "vo": "Why is it called Black Friday? It is not about stores making a profit.", "hold": 0.2 },
+  { "id": "s02", "vo": "You have heard the story. Stores lose money all year, then finally get into the black." },
+  { "id": "s03", "vo": "But that story came much later." },
+  { "id": "s04", "vo": "In the 1950s, police in Philadelphia dreaded the day after Thanksgiving." },
+  { "id": "s05", "vo": "Huge crowds of shoppers poured into the city, and traffic jammed every street." },
+  { "id": "s06", "vo": "For the police, it was a nightmare. So they called it Black Friday." },
+  { "id": "s07", "vo": "In 1961, the city tried to rename it Big Friday. It never caught on." },
+  { "id": "s08", "vo": "By 1975, the name had reached The New York Times." },
+  { "id": "s09", "vo": "Stores did not like the gloomy name." },
+  { "id": "s10", "vo": "So in 1981, a happier story appeared. Red ink for losses, black ink for profit." },
+  { "id": "s11", "vo": "The traffic jam came first. The profit story came second." },
+  { "id": "s12", "vo": "Big Friday or Black Friday? Which name would you pick? Comment big or black, and follow for part twelve.", "hold": 0.6 }
+ ]
+}
