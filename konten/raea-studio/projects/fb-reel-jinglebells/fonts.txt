@@ -1,0 +1,4 @@
+ELEPHNT.TTF
+GLECB.TTF
+HTOWERTI.TTF
+copper.ttf

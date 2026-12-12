@@ -1,0 +1,59 @@
+{
+ "voice": "clone-yudi-omnivoice (setup Black Friday)",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  {
+   "id": "s01",
+   "vo": "Why is a baker's dozen thirteen? It was not to dodge punishment.",
+   "hold": 0.2
+  },
+  {
+   "id": "s02",
+   "vo": "The popular story says medieval bakers feared harsh fines for selling light bread."
+  },
+  {
+   "id": "s03",
+   "vo": "So they threw in one extra loaf, just to be safe."
+  },
+  {
+   "id": "s04",
+   "vo": "But historians say that story does not add up."
+  },
+  {
+   "id": "s05",
+   "vo": "Each loaf was weighed on its own. An extra loaf would not save a light one."
+  },
+  {
+   "id": "s06",
+   "vo": "The real answer is hidden in the old law books of London."
+  },
+  {
+   "id": "s07",
+   "vo": "Bakers sold their bread to street sellers called hucksters."
+  },
+  {
+   "id": "s08",
+   "vo": "For every twelve loaves they bought, the baker handed over thirteen."
+  },
+  {
+   "id": "s09",
+   "vo": "That extra one was called the vantage loaf. It was the seller's profit."
+  },
+  {
+   "id": "s10",
+   "vo": "So the thirteenth loaf was not a gift, and not a safety net. It was a paycheck."
+  },
+  {
+   "id": "s11",
+   "vo": "That is the real baker's dozen."
+  },
+  {
+   "id": "s12",
+   "vo": "Twelve or thirteen? Which dozen would you take? Comment twelve or thirteen, and follow for part thirteen.",
+   "hold": 0.6
+  }
+ ],
+ "ref_text": "(transkrip assets/ref-yudi.wav di laptop; rekaman tidak ikut repo)"
+}

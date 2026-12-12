@@ -1,0 +1,22 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "-1Hz",
+ "gap": 0.15,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "type": "footage", "vo": "Why is Jingle Bells a Christmas song? It never mentions Christmas.", "hold": 0.2 },
+  { "id": "s02", "type": "anim", "vo": "Check the lyrics. No Santa, no tree, no presents." },
+  { "id": "s03", "type": "footage", "vo": "Just snow, a horse and a fast sleigh." },
+  { "id": "s04", "type": "footage", "vo": "James Pierpont published it in September 1857 as The One Horse Open Sleigh." },
+  { "id": "s05", "type": "footage", "vo": "Back then songs about sleigh rides were a popular trend." },
+  { "id": "s06", "type": "anim", "vo": "And the bells were not decoration. A sleigh on snow is almost silent." },
+  { "id": "s07", "type": "footage", "vo": "So horses wore bells to help avoid a crash." },
+  { "id": "s08", "type": "footage", "vo": "Over the next decades the winter song slowly became a Christmas song." },
+  { "id": "s09", "type": "footage", "vo": "Then in December 1965 two astronauts reported a strange object in orbit." },
+  { "id": "s10", "type": "footage", "vo": "It was a prank. They pulled out a harmonica and small bells and played Jingle Bells in space." },
+  { "id": "s11", "type": "footage", "vo": "So a sleigh song without Christmas became the sound of Christmas." },
+  { "id": "s12", "type": "footage", "vo": "Do you sing it for the snow or for Santa? Comment snow or Santa and follow for part fourteen.", "hold": 0.6 }
+ ]
+}

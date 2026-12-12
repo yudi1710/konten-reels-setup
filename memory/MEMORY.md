@@ -14,4 +14,5 @@
 - [Reels full-bleed tanpa bingkai](feedback_reels-full-bleed-tanpa-bingkai.md) — tiap frame gambar penuh tepi ke tepi; latar polos/margin arsip bikin FB tandai 'batas tepi'
 - [CTA komen kata kunci + follow tap](feedback_reels-pola-cta-komen-kata-kunci.md) — dari reel referensi user: tutup dengan COMMENT "KATA" + tombol Follow diklik; hook manfaat; listicle bernomor
 - [YouTube Hidden Whys](project_youtube-hidden-whys.md) — channel YT kedua @HiddenWhys, logo ? + lubang kunci emas, upload seri EN sebagai Shorts
-- [Suara clone Yudi](project_suara-clone-yudi.md) — VoiceStudio/OmniVoice lokal, non-komersial, pipeline + keluhan logat
+- [Reels tanpa tulisan episode](feedback_reels-tanpa-tulisan-episode.md) — sejak 2026-12-12 badge "WHY IS IT LIKE THAT? #n" tidak dipasang di video
+- [Hook berlapis](feedback_reels-hook-berlapis.md) — sejak #14: teks hook ≠ ucapan, bab bernomor, caption 2-3 kata kuning, CTA Save+Share

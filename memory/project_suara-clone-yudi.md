@@ -1,20 +1,28 @@
 ---
 name: suara-clone-yudi
-description: "User ingin Reels pakai suaranya sendiri (clone lewat VoiceStudio lokal); status lisensi, referensi, pipeline, dan keluhan logat"
+description: "Standar suara clone Yudi = setup episode Black Friday (referensi asli bahasa Indonesia); VoiceStudio lokal, lisensi, pipeline, batas laptop"
 metadata:
   node_type: memory
   type: project
   originSessionId: ada41a78-bb7e-496a-a225-068632c4942e
-  modified: 2026-12-06T10:36:51.899Z
+  modified: 2026-12-06T16:06:44.758Z
 ---
 
-Sejak 2026-12-06 user ingin episode seri [[project_seri-why-is-it-like-that]] memakai suara dia sendiri. Episode #11 (Black Friday) dibuat dengan clone suaranya.
+Sejak 2026-12-06 user ingin episode seri [[project_seri-why-is-it-like-that]] memakai suara dia sendiri (#11 Black Friday, #12 Baker's Dozen).
 
-- VoiceStudio v0.5.8 terpasang di Windows (backend http://127.0.0.1:3900, CPU, RAM laptop cuma ~0,7 GB bebas dari 7,8 GB). User juga mau memasangnya di Linux.
-- Referensi suara: `raea-studio/projects/fb-reel-blackfriday/assets/ref-yudi.wav` (10 dtk, kalimat bahasa Indonesia dari potongan rekaman call; hanya suara user).
-- Pipeline: `tools/clone-vo.sh` (POST /generate engine=omnivoice, ref_audio diupload, seed 1710, num_step 48, speed 1.05; ~7 menit per segmen) → `tools/words.py` (faster-whisper small, timing kata) → `tools/prep-clone.js` (timeline + vo.wav).
-- OmniVoice = CC-BY-NC (non-komersial). Lisensinya diterima user sendiri di Model Catalogue. Jangan dipakai di Reels yang dimonetisasi tanpa ganti mesin.
-- Keluhan user: logat dan intonasi clone kurang bagus. OmniVoice tidak bisa diarahkan logatnya (instruct hanya untuk voice design). Jalan keluar yang belum dicoba: CosyVoice 3 "keep delivery" convert (Apache 2.0, ~9,8 GB, berat) atau rekam ulang referensi berbahasa Inggris di ruangan sepi.
+**STANDAR (keputusan user 2026-12-06, "setup untuk semuanya pake itu"): pakai setup episode Black Friday.**
+- Referensi: `assets/ref-yudi.wav` (10 dtk, potongan suara asli user berbahasa Indonesia; master di `fb-reel-blackfriday/assets/ref-yudi.wav`), ref_text = transkripnya (di script.json, tidak ikut repo).
+- Pengaturan: engine omnivoice, language en, seed 1710, num_step 48, guidance_scale 2.2, speed 1.05.
+- Percobaan referensi clone berbahasa Inggris (clone-yudi-contoh-1.wav, dipakai #12) skornya lebih "Inggris" di whisper, tapi setelah mendengar hasilnya user minta kembali ke setup Black Friday. Jangan pakai referensi Inggris itu lagi kecuali diminta.
 
-**Why:** user mau konten terasa milik sendiri, tapi Page-nya dimonetisasi, jadi lisensi penting.
-**How to apply:** tiap episode suara-clone, ingatkan soal lisensi; kata yang sulit diucapkan (mis. "hated" terdengar "hit it") cek pakai whisper lalu ganti kalimatnya.
+Cara cepat yang terbukti (2026-12-07, 12/12 tanpa gagal, ~5 menit per segmen): VoiceStudio baru dibuka, lalu `STEPS=32 PROFILE=e65d034b bash tools/clone-vo.sh` (profil "Yudi (standar)" berisi referensi yang sama; versi terbaru script di fb-reel-bakersdozen/tools).
+
+Pipeline: `tools/clone-vo.sh` (per segmen) → kalau gagal "600s compute" pakai `tools/split-gen.sh <id> "potongan 1" "potongan 2"` → `tools/words.py` (faster-whisper small, timing kata) → `tools/prep-clone.js` (timeline + vo.wav).
+
+Batas laptop: CPU saja, RAM 7,8 GB (sering sisa <1 GB). ~7–10 menit per kalimat; job yang ditinggalkan tetap menghitung dan menumpuk → restart VoiceStudio (matikan proses di folder VoiceStudio, buka lagi) lalu ulang. Minta user tutup Chrome/Discord. VoiceStudio harus tetap terbuka (boleh minimize) selama proses.
+
+- OmniVoice = CC-BY-NC (non-komersial), lisensi diterima user sendiri. Jangan dipakai di Reels yang dimonetisasi tanpa ganti mesin; tandai di caption.
+- Opsi logat lebih baik yang belum dicoba: CosyVoice 3 "keep delivery" convert (Apache 2.0, ~9,8 GB).
+
+**Why:** user mau konten terasa milik sendiri dan sudah memilih gaya suara Black Friday setelah membandingkan.
+**How to apply:** tiap episode suara-clone pakai setup standar di atas; cek kata sulit pakai whisper lalu ganti kalimatnya (mis. "hated" terdengar "hit it"); ingatkan soal lisensi.

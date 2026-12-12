@@ -1,0 +1,22 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "pitch": "-1Hz",
+ "gap": 0.12,
+ "lead": 0.06,
+ "fps": 30,
+ "segments": [
+  { "id": "s01", "vo": "Your Christmas lights began with eighty bulbs and a man nobody believed.", "hold": 0.2 },
+  { "id": "s02", "vo": "Stay to the end, because the twist is how long it took." },
+  { "id": "s03", "vo": "One. The fire. For years families lit their Christmas trees with real candles." },
+  { "id": "s04", "vo": "They were glued on with wax or pinned to the branches of a dry tree." },
+  { "id": "s05", "vo": "Two. The stunt. In December 1882 Edward Johnson, who worked with Thomas Edison, tried something new." },
+  { "id": "s06", "vo": "He hand wired eighty red, white and blue bulbs, each the size of a walnut." },
+  { "id": "s07", "vo": "Local papers ignored it. They thought it was a publicity stunt." },
+  { "id": "s08", "vo": "Three. The price. In 1895 the White House got an electric tree." },
+  { "id": "s09", "vo": "But for regular families electric lights were far too expensive." },
+  { "id": "s10", "vo": "So candles stayed on trees until about 1930." },
+  { "id": "s11", "vo": "Almost fifty years for the safer idea to win." },
+  { "id": "s12", "vo": "Save this for your next trivia night, and send it to the one who puts up your lights.", "hold": 0.8 }
+ ]
+}
